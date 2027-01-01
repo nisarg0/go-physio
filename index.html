@@ -7,7 +7,7 @@
   <meta property="og:title" content="Go Physio — Your Home Exercise Plan" />
   <meta property="og:description" content="Tap to view your prescribed physiotherapy exercises and form demonstrations. No app download or login needed." />
   <title>Go Physio — Home Exercise Plans</title>
-  <link rel="stylesheet" href="./app/styles.css" />
+  <link rel="stylesheet" href="./app/styles.css?v=3" />
 </head>
 <body>
 
@@ -37,8 +37,8 @@
           <input id="doctorNameInput" class="input" type="text" placeholder="e.g., Dr. Ananya" autocomplete="off" />
         </div>
         <div class="field">
-          <label for="patientPhoneInput">Patient's WhatsApp Number (optional)</label>
-          <input id="patientPhoneInput" class="input" type="tel" placeholder="Leave blank to pick in WhatsApp" autocomplete="off" />
+          <label for="doctorPhoneInput">Doctor / Clinic Phone (saved)</label>
+          <input id="doctorPhoneInput" class="input" type="tel" placeholder="e.g., +91 98765 43210" autocomplete="off" />
         </div>
       </div>
 
@@ -121,6 +121,10 @@
       <div id="patientDoctorLine" class="patient-hero-sub">Go Physio · Your Home Exercises</div>
       <h1 id="patientNameHeading">Your Exercises</h1>
       <div id="patientSummaryMeta" class="patient-hero-meta"></div>
+      <div id="patientDoctorActions" class="doctor-contact-row hidden">
+        <a id="callDoctorBtn" href="#" class="btn btn-sm btn-primary">📞 Call Doctor</a>
+        <a id="waDoctorBtn" href="#" target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">💬 WhatsApp</a>
+      </div>
     </section>
 
     <div id="patientExerciseCards"></div>
@@ -202,11 +206,11 @@
   <div id="toast" class="toast hidden"></div>
 
   <!-- Zero-Backend Bundled Scripts (Works on GitHub Pages + Local File) -->
-  <script src="./data/bundle.js?v=2"></script>
-  <script src="./animations/engine.js?v=2"></script>
-  <script src="./animations/shoulder.js?v=2"></script>
-  <script src="./animations/knee.js?v=2"></script>
-  <script src="./app/codec.js?v=2"></script>
-  <script src="./app/app.js?v=2"></script>
+  <script src="./data/bundle.js?v=3"></script>
+  <script src="./animations/engine.js?v=3"></script>
+  <script src="./animations/shoulder.js?v=3"></script>
+  <script src="./animations/knee.js?v=3"></script>
+  <script src="./app/codec.js?v=3"></script>
+  <script src="./app/app.js?v=3"></script>
 </body>
 </html>
