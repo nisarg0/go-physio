@@ -3,11 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none';" />
   <meta name="theme-color" content="#0f766e" />
-  <meta property="og:title" content="Go Physio — Your Home Exercise Plan" />
-  <meta property="og:description" content="Tap to view your prescribed physiotherapy exercises and form demonstrations. No app download or login needed." />
+  <meta property="og:title" content="Go Physio — Home Exercise Plan" />
+  <meta property="og:description" content="Tap to view your prescribed physiotherapy exercises and form animations. No login required." />
   <title>Go Physio — Home Exercise Plans</title>
-  <link rel="stylesheet" href="./app/styles.css?v=3" />
+  <link rel="stylesheet" href="./app/styles.css?v=4" />
 </head>
 <body>
 
@@ -18,33 +21,36 @@
         <div class="brand-mark">GP</div>
         <div>
           <h1>Go Physio</h1>
-          <p>Quick prescription builder · 20 core exercises</p>
+          <p>Quick prescription builder · 12 templates · 20 animations</p>
         </div>
       </div>
-      <a href="./animations/gallery.html" target="_blank" class="btn btn-sm">All 20 Animations ↗</a>
+      <a href="./animations/gallery.html" target="_blank" rel="noopener noreferrer" class="btn btn-sm">All 20 Animations ↗</a>
     </header>
 
-    <!-- Patient & Clinic Details -->
+    <!-- 1. Patient & Clinic Details -->
     <section class="card">
-      <div class="section-title">1. Patient Details</div>
+      <div class="section-title">1. Patient & Clinic Details</div>
       <div class="form-grid">
         <div class="field">
           <label for="patientNameInput">Patient Name *</label>
-          <input id="patientNameInput" class="input" type="text" placeholder="e.g., Prashant Gogate" autocomplete="off" />
+          <input id="patientNameInput" class="input" type="text" placeholder="e.g., Patient Name" autocomplete="off" maxlength="60" />
         </div>
         <div class="field">
           <label for="doctorNameInput">Doctor / Clinic Name (saved)</label>
-          <input id="doctorNameInput" class="input" type="text" placeholder="e.g., Dr. Ananya" autocomplete="off" />
+          <input id="doctorNameInput" class="input" type="text" placeholder="e.g., Dr. Ananya" autocomplete="off" maxlength="60" />
         </div>
         <div class="field">
           <label for="doctorPhoneInput">Doctor / Clinic Phone (saved)</label>
-          <input id="doctorPhoneInput" class="input" type="tel" placeholder="e.g., +91 98765 43210" autocomplete="off" />
+          <input id="doctorPhoneInput" class="input" type="tel" placeholder="e.g., 9876543210 or +91..." autocomplete="off" maxlength="20" />
         </div>
       </div>
 
-      <!-- Recent Patients (Loaded from localStorage if present) -->
+      <!-- Recent Patients (Saved in localStorage) -->
       <div id="recentPatientsWrap" class="hidden" style="margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--card-border);">
-        <div class="section-title" style="margin-bottom: 6px;">Recent Patients</div>
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
+          <div class="section-title" style="margin: 0;">Recent Patients</div>
+          <button id="clearRecentBtn" type="button" class="btn btn-sm btn-ghost" style="min-height: 28px; padding: 2px 8px; font-size: 12px;">Clear History</button>
+        </div>
         <div id="recentPatientsList" class="pill-row"></div>
       </div>
     </section>
@@ -52,38 +58,54 @@
     <!-- Builder Two-Column Workspace -->
     <div class="builder-layout">
 
-      <!-- Left: Quick Catalog Picker -->
-      <section class="card">
-        <div class="section-title">2. Pick Exercises</div>
+      <!-- Left: Quick Template Search + Individual Exercise Catalog -->
+      <div style="display: flex; flex-direction: column; gap: 16px;">
 
-        <!-- 1-Tap Templates -->
-        <div class="pill-row" style="margin-bottom: 10px;">
-          <span style="font-size: 12px; font-weight: 700; color: var(--muted-foreground);">Quick Templates:</span>
-          <div id="templatePills" class="pill-row"></div>
-        </div>
+        <!-- 2A. Searchable Complete Rehab Packets (Quick Templates) -->
+        <section class="card">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;">
+            <div class="section-title" style="margin: 0;">2A. Quick Rehab Templates (12 Packets)</div>
+            <span id="templateCountLabel" style="font-size: 12px; color: var(--muted-foreground);">12 templates</span>
+          </div>
 
-        <!-- Category Filters + Search -->
-        <div class="pill-row" style="margin-bottom: 10px;">
-          <button id="catAll" type="button" class="pill active">All (20)</button>
-          <button id="catShoulder" type="button" class="pill">Frozen Shoulder (10)</button>
-          <button id="catKnee" type="button" class="pill">Knee Rehab (10)</button>
-        </div>
+          <input id="templateSearchInput" class="input" type="search" placeholder="Search quick template (e.g. TKR, ACL, OA, thawing, rotator cuff)..." />
 
-        <input id="searchInput" class="input" type="search" placeholder="Search exercise or shorthand (e.g. SLR, wall, pendulum)..." />
+          <div id="templateGrid" class="template-grid"></div>
+        </section>
 
-        <!-- Exercise Rows -->
-        <div id="catalogList" class="catalog-list"></div>
-      </section>
+        <!-- 2B. Add / Mix Specific Exercises From Catalog -->
+        <section class="card">
+          <div class="section-title">2B. Add or Customize Individual Exercises</div>
 
-      <!-- Right: Selected Plan & Dosage Review -->
-      <section class="card">
+          <div class="pill-row" style="margin-bottom: 10px;">
+            <button id="catAll" type="button" class="pill active">All (20)</button>
+            <button id="catShoulder" type="button" class="pill">Frozen Shoulder (10)</button>
+            <button id="catKnee" type="button" class="pill">Knee Rehab (10)</button>
+          </div>
+
+          <input id="searchInput" class="input" type="search" placeholder="Search individual exercise (e.g. SLR, wall slide, pendulum, TKE)..." />
+
+          <div id="catalogList" class="catalog-list"></div>
+        </section>
+      </div>
+
+      <!-- Right: 3. Selected Plan & Dosage Review -->
+      <section id="selectedPlanSection" class="card">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
           <div class="section-title" style="margin: 0;">3. Selected Plan (<span id="selectedCountHeader">0</span>)</div>
           <button id="clearPlanBtn" type="button" class="btn btn-sm btn-ghost">Clear All</button>
         </div>
 
+        <!-- 1-Tap Bulk Side Switcher (Huge Clinic Time-Saver) -->
+        <div id="bulkSideBar" class="hidden" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; padding: 8px 10px; border-radius: 10px; background: var(--background); border: 1px solid var(--card-border);">
+          <span style="font-size: 12px; font-weight: 700; color: var(--muted-foreground);">Set all sides:</span>
+          <button id="bulkLeftBtn" type="button" class="side-chip">All Left</button>
+          <button id="bulkRightBtn" type="button" class="side-chip">All Right</button>
+          <button id="bulkBothBtn" type="button" class="side-chip">All Both</button>
+        </div>
+
         <div id="emptyPlanState" style="padding: 24px 12px; text-align: center; color: var(--muted-foreground); font-size: 14px; border: 1.5px dashed var(--border); border-radius: 12px;">
-          Tap any exercises on the left—or tap a <strong>Quick Template</strong> above—to build the patient's WhatsApp routine.
+          Pick a <strong>Quick Rehab Template</strong> or tick individual exercises to build the patient's routine.
         </div>
 
         <div id="selectedList" class="selected-list"></div>
@@ -102,14 +124,15 @@
     <!-- Sticky Bottom Share Bar -->
     <div class="sticky-share-bar">
       <div class="sticky-share-inner">
-        <div style="font-size: 14px; font-weight: 700;">
+        <button id="jumpSelectedBtn" type="button" class="sticky-jump-btn">
           <span id="stickyCount">0 exercises</span>
           <span id="stickyPatientPreview" style="color: var(--muted-foreground); font-weight: 500;"></span>
-        </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-          <button id="previewPatientBtn" type="button" class="btn btn-sm">Preview Page</button>
+          <span id="stickyJumpHint" class="hidden" style="color: var(--primary); font-size: 12px; margin-left: 4px;">Edit ↓</span>
+        </button>
+        <div style="display: flex; flex-wrap: nowrap; gap: 6px;">
+          <button id="previewPatientBtn" type="button" class="btn btn-sm">Preview</button>
           <button id="copyLinkBtn" type="button" class="btn btn-sm btn-primary">Copy Link</button>
-          <button id="whatsappShareBtn" type="button" class="btn btn-sm btn-whatsapp">Share on WhatsApp</button>
+          <button id="whatsappShareBtn" type="button" class="btn btn-sm btn-whatsapp">WhatsApp</button>
         </div>
       </div>
     </div>
@@ -122,8 +145,8 @@
       <h1 id="patientNameHeading">Your Exercises</h1>
       <div id="patientSummaryMeta" class="patient-hero-meta"></div>
       <div id="patientDoctorActions" class="doctor-contact-row hidden">
-        <a id="callDoctorBtn" href="#" class="btn btn-sm btn-primary">📞 Call Doctor</a>
-        <a id="waDoctorBtn" href="#" target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">💬 WhatsApp</a>
+        <a id="callDoctorBtn" href="#" class="btn btn-primary">📞 Call Doctor</a>
+        <a id="waDoctorBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 WhatsApp</a>
       </div>
     </section>
 
@@ -146,7 +169,7 @@
 
   <!-- ==================== VERTICAL ANIMATION VIDEO PLAYER MODAL ==================== -->
   <div id="videoModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalExTitle">
-    <div class="video-sheet">
+    <div id="videoSheet" class="video-sheet">
       <div class="video-sheet-header">
         <div style="min-width: 0;">
           <div id="modalStepMeta" style="font-size: 12px; font-weight: 700; color: var(--primary);"></div>
@@ -155,49 +178,52 @@
         <button id="closeModalBtn" type="button" class="btn btn-sm" aria-label="Close video">Close ✕</button>
       </div>
 
-      <div class="video-stage-wrap">
-        <div class="phase-strip">
-          <span class="phase-pill">
-            <span id="modalPhaseDot" class="phase-dot"></span>
-            <span id="modalPhaseLabel">Loading...</span>
-          </span>
-          <span id="modalPhaseBadge" style="font-family: ui-monospace, SFMono-Regular, monospace; font-weight: 700; color: var(--primary);"></span>
+      <div id="videoScrollBody" class="video-scroll-body">
+        <div class="video-stage-wrap" id="modalStageTapArea" title="Tap to Pause or Play">
+          <div class="phase-strip">
+            <span class="phase-pill">
+              <span id="modalPhaseDot" class="phase-dot"></span>
+              <span id="modalPhaseLabel">Loading...</span>
+            </span>
+            <span id="modalPhaseBadge" style="font-family: ui-monospace, SFMono-Regular, monospace; font-weight: 700; color: var(--primary);"></span>
+          </div>
+          <svg id="modalSvgStage" viewBox="0 0 280 250" style="width: 100%; height: auto; display: block; cursor: pointer;"></svg>
         </div>
-        <svg id="modalSvgStage" viewBox="0 0 280 250" style="width: 100%; height: auto; display: block;"></svg>
+
+        <div class="cycle-track">
+          <div id="modalCycleBar" class="cycle-fill"></div>
+        </div>
+
+        <div class="video-sheet-body">
+          <div class="focus-dosage-banner">
+            <div id="modalBigDosage" class="focus-big-rx"></div>
+            <span id="modalSideBadge" class="side-badge"></span>
+          </div>
+
+          <div id="modalDoctorNote" class="doctor-note-box hidden"></div>
+
+          <div class="video-controls-row">
+            <button id="modalPlayBtn" type="button" class="btn btn-primary">Pause</button>
+            <button id="modalSpeedBtn" type="button" class="btn">Slow (0.5×)</button>
+            <button id="modalGuideBtn" type="button" class="btn">Guides: On</button>
+          </div>
+
+          <div class="cue-card cue-do">
+            <strong>How to do it:</strong>
+            <ol id="modalCueDoList" class="cue-list"></ol>
+          </div>
+          <div class="cue-card cue-avoid">
+            <strong>Avoid these mistakes:</strong>
+            <ul id="modalCueAvoidList" class="cue-list"></ul>
+          </div>
+          <div id="modalStopIf" style="font-size: 14px; color: var(--muted-foreground);"></div>
+        </div>
       </div>
 
-      <div class="cycle-track">
-        <div id="modalCycleBar" class="cycle-fill"></div>
-      </div>
-
-      <div class="video-sheet-body">
-        <div class="focus-dosage-banner">
-          <div id="modalBigDosage" class="focus-big-rx"></div>
-          <span id="modalSideBadge" class="side-badge"></span>
-        </div>
-
-        <div id="modalDoctorNote" class="doctor-note-box hidden"></div>
-
-        <div class="video-controls-row">
-          <button id="modalPlayBtn" type="button" class="btn btn-primary">Pause</button>
-          <button id="modalSpeedBtn" type="button" class="btn">1× Speed</button>
-          <button id="modalGuideBtn" type="button" class="btn">Guides: On</button>
-        </div>
-
-        <div id="modalNavRow" class="video-controls-row">
-          <button id="modalPrevBtn" type="button" class="btn">← Previous</button>
-          <button id="modalNextBtn" type="button" class="btn">Next Exercise →</button>
-        </div>
-
-        <div class="cue-card cue-do">
-          <strong>How to do it:</strong>
-          <span id="modalCueDo"></span>
-        </div>
-        <div class="cue-card cue-avoid">
-          <strong>Avoid this mistake:</strong>
-          <span id="modalCueAvoid"></span>
-        </div>
-        <div id="modalStopIf" style="font-size: 13px; color: var(--muted-foreground);"></div>
+      <!-- Pinned Bottom Prev/Next Navigation -->
+      <div id="modalNavRow" class="video-sheet-footer">
+        <button id="modalPrevBtn" type="button" class="btn">← Previous</button>
+        <button id="modalNextBtn" type="button" class="btn btn-primary">Next Exercise →</button>
       </div>
     </div>
   </div>
@@ -206,11 +232,11 @@
   <div id="toast" class="toast hidden"></div>
 
   <!-- Zero-Backend Bundled Scripts (Works on GitHub Pages + Local File) -->
-  <script src="./data/bundle.js?v=3"></script>
-  <script src="./animations/engine.js?v=3"></script>
-  <script src="./animations/shoulder.js?v=3"></script>
-  <script src="./animations/knee.js?v=3"></script>
-  <script src="./app/codec.js?v=3"></script>
-  <script src="./app/app.js?v=3"></script>
+  <script src="./data/bundle.js?v=4"></script>
+  <script src="./animations/engine.js?v=4"></script>
+  <script src="./animations/shoulder.js?v=4"></script>
+  <script src="./animations/knee.js?v=4"></script>
+  <script src="./app/codec.js?v=4"></script>
+  <script src="./app/app.js?v=4"></script>
 </body>
 </html>

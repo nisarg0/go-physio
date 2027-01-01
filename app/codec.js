@@ -1,38 +1,53 @@
 /**
- * Go Physio — Ultra-Clean Compact Plan URL Codec (v2)
- * Produces short, human-readable WhatsApp links with ZERO ugly base64 gibberish:
- *   https://nisarg0.github.io/go-physio/#/prashant-gogate?ex=0r,1r,2r,3r&by=Dr-Sharma
- *
- * Format per exercise token in `ex` (comma-separated):
- *   <idx>[<sideCode>][.<sets>x<reps>][.<hold>h]
- *   - Defaults are omitted so a standard exercise is just 1-2 chars (e.g. "0r" or "6")!
- *   - sideCode: l (Left), r (Right), b (Both) — omitted when matching default
- *   - Custom notes (if any) are stored cleanly in optional `n` param.
- *   - Fully backwards-compatible with v1 `?d=` base64 links.
+ * Go Physio — Hardened Compact Plan URL Codec (v2.1)
+ * Clean short WhatsApp URLs:
+ *   https://nisarg0.github.io/go-physio/#/prashant-gogate?ex=0,1,2,3&by=Dr-Ananya&ph=%2B919876543210
+ * Hardened against XSS, prototype pollution, unbounded URL DoS, and invalid dosage/phone values.
  */
 
 window.GoPhysioCodec = (function () {
-  const SIDE_TO_V1 = {
-    "Left leg": "ll",
-    "Right leg": "rl",
-    "Left shoulder": "ls",
-    "Right shoulder": "rs",
-    "Left side": "l",
-    "Right side": "r",
-    "Both sides": "b",
-    "Both legs": "bl",
-    "Affected leg": "al",
-    "Affected arm": "aa",
-    "Affected shoulder": "as"
-  };
+  const MAX_HASH_LEN = 4096;
+  const MAX_ITEMS = 25;
+  const MAX_NAME_LEN = 60;
+  const MAX_NOTE_LEN = 120;
 
-  const V1_TO_SIDE = Object.fromEntries(
-    Object.entries(SIDE_TO_V1).map(([k, v]) => [v, k])
-  );
+  const V1_TO_SIDE = Object.assign(Object.create(null), {
+    ll: "Left leg",
+    rl: "Right leg",
+    ls: "Left shoulder",
+    rs: "Right shoulder",
+    l: "Left side",
+    r: "Right side",
+    b: "Both sides",
+    bl: "Both legs",
+    al: "Affected leg",
+    aa: "Affected arm",
+    as: "Affected shoulder"
+  });
+
+  function clampInt(val, min, max, fallback) {
+    const n = Number(val);
+    if (!Number.isFinite(n)) return fallback;
+    return Math.max(min, Math.min(max, Math.round(n)));
+  }
+
+  function sanitizeText(str, maxLen) {
+    return String(str || "")
+      .replace(/[\u0000-\u001F\u007F]/g, " ")
+      .trim()
+      .slice(0, maxLen);
+  }
+
+  function normalizePhone(raw) {
+    const cleaned = String(raw || "").replace(/[^\d+]/g, "");
+    const hasPlus = cleaned.startsWith("+");
+    const digits = cleaned.replace(/\D/g, "");
+    if (digits.length < 7 || digits.length > 15) return "";
+    return hasPlus ? `+${digits}` : digits;
+  }
 
   function slugifyName(name) {
-    const clean = (name || "patient")
-      .trim()
+    const clean = sanitizeText(name, MAX_NAME_LEN)
       .toLowerCase()
       .replace(/[^a-z0-9\s-]/g, "")
       .replace(/\s+/g, "-")
@@ -42,15 +57,17 @@ window.GoPhysioCodec = (function () {
   }
 
   function unslugifyName(slug) {
-    return (slug || "Patient")
+    let decoded = slug || "Patient";
+    try { decoded = decodeURIComponent(decoded); } catch (_) {}
+    const words = sanitizeText(decoded, MAX_NAME_LEN)
       .split("-")
       .filter(Boolean)
-      .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-      .join(" ");
+      .map((w) => w.charAt(0).toUpperCase() + w.slice(1));
+    return words.length ? words.join(" ") : "Patient";
   }
 
   function sideToShort(side) {
-    const s = (side || "").toLowerCase();
+    const s = String(side || "").toLowerCase();
     if (s.startsWith("left")) return "l";
     if (s.startsWith("right")) return "r";
     return "b";
@@ -68,7 +85,7 @@ window.GoPhysioCodec = (function () {
   }
 
   function fromBase64Url(b64) {
-    let s = b64.replace(/-/g, "+").replace(/_/g, "/");
+    let s = String(b64 || "").replace(/-/g, "+").replace(/_/g, "/");
     while (s.length % 4) s += "=";
     const bin = atob(s);
     const bytes = new Uint8Array(bin.length);
@@ -76,15 +93,12 @@ window.GoPhysioCodec = (function () {
     return new TextDecoder().decode(bytes);
   }
 
-  /**
-   * Build clean, short query params for a patient plan.
-   */
   function encodeCompactParams(plan, catalog) {
     const indexById = new Map(catalog.map((e, i) => [e.id, i]));
     const tokens = [];
     const notes = [];
 
-    (plan.items || []).forEach((item, pos) => {
+    (plan.items || []).slice(0, MAX_ITEMS).forEach((item, pos) => {
       const idx = indexById.has(item.id) ? indexById.get(item.id) : -1;
       if (idx < 0) return;
 
@@ -95,9 +109,9 @@ window.GoPhysioCodec = (function () {
       const defHold = def.hold_seconds || 0;
       const defSide = defaultSideShort(ex);
 
-      const sets = Number(item.sets) || defSets;
-      const reps = Number(item.reps) || defReps;
-      const hold = item.hold != null ? Number(item.hold) : defHold;
+      const sets = clampInt(item.sets, 1, 20, defSets);
+      const reps = clampInt(item.reps, 1, 50, defReps);
+      const hold = clampInt(item.hold, 0, 120, defHold);
       const sc = sideToShort(item.side);
 
       let tok = String(idx);
@@ -106,54 +120,53 @@ window.GoPhysioCodec = (function () {
       if (hold !== defHold) tok += `.${hold}h`;
       tokens.push(tok);
 
-      if (item.note && item.note.trim()) {
-        notes.push(`${pos}:${item.note.trim()}`);
+      const safeNote = sanitizeText(item.note, MAX_NOTE_LEN).replace(/\|/g, "/");
+      if (safeNote) {
+        notes.push(`${pos}:${safeNote}`);
       }
     });
 
     const parts = [];
     if (tokens.length) parts.push(`ex=${tokens.join(",")}`);
-    if (plan.doctorName && plan.doctorName.trim()) {
-      const cleanDoc = plan.doctorName.trim().replace(/\s+/g, "-");
-      parts.push(`by=${encodeURIComponent(cleanDoc)}`);
-    }
-    if (plan.doctorPhone && plan.doctorPhone.trim()) {
-      const digits = plan.doctorPhone.replace(/[^\d+]/g, "");
-      if (digits) parts.push(`ph=${encodeURIComponent(digits)}`);
-    }
-    if (notes.length) {
-      parts.push(`n=${encodeURIComponent(notes.join("|"))}`);
-    }
+    const cleanDoc = sanitizeText(plan.doctorName, MAX_NAME_LEN).replace(/\s+/g, "-");
+    if (cleanDoc) parts.push(`by=${encodeURIComponent(cleanDoc)}`);
+    const cleanPhone = normalizePhone(plan.doctorPhone);
+    if (cleanPhone) parts.push(`ph=${encodeURIComponent(cleanPhone)}`);
+    if (notes.length) parts.push(`n=${encodeURIComponent(notes.join("|"))}`);
     return parts.join("&");
   }
 
   function decodeCompactParams(slug, params, catalog) {
-    const exParam = params.get("ex") || "";
-    const byParam = (params.get("by") || "").replace(/-/g, " ").trim();
-    const phParam = (params.get("ph") || "").trim();
-    const notesParam = params.get("n") || "";
+    const exParam = (params.get("ex") || "").slice(0, 1024);
+    const byParam = sanitizeText((params.get("by") || "").replace(/-/g, " "), MAX_NAME_LEN);
+    const phParam = normalizePhone(params.get("ph") || "");
+    const notesParam = (params.get("n") || "").slice(0, 1500);
 
-    const notesByPos = {};
+    const notesByPos = new Map();
     if (notesParam) {
-      notesParam.split("|").forEach((entry) => {
+      notesParam.split("|").slice(0, MAX_ITEMS).forEach((entry) => {
         const sep = entry.indexOf(":");
         if (sep > 0) {
-          notesByPos[Number(entry.slice(0, sep))] = entry.slice(sep + 1);
+          const posKey = Number(entry.slice(0, sep));
+          if (Number.isInteger(posKey) && posKey >= 0 && posKey < MAX_ITEMS) {
+            notesByPos.set(posKey, sanitizeText(entry.slice(sep + 1), MAX_NOTE_LEN));
+          }
         }
       });
     }
 
     const items = exParam
       .split(",")
+      .slice(0, MAX_ITEMS)
       .map((s) => s.trim())
       .filter(Boolean)
       .map((tok, pos) => {
-        const segs = tok.split(".");
-        const headMatch = segs[0].match(/^(\d+)([lrb])?$/);
+        const segs = tok.split(".").slice(0, 4);
+        const headMatch = segs[0].match(/^(\d{1,2})([lrb])?$/);
         if (!headMatch) return null;
         const idx = Number(headMatch[1]);
+        if (!Number.isInteger(idx) || idx < 0 || idx >= catalog.length) return null;
         const ex = catalog[idx];
-        if (!ex) return null;
 
         const def = ex.default_prescription || {};
         let sets = def.sets || 3;
@@ -163,13 +176,13 @@ window.GoPhysioCodec = (function () {
 
         for (let k = 1; k < segs.length; k++) {
           const seg = segs[k];
-          const sr = seg.match(/^(\d+)x(\d+)$/);
-          const h = seg.match(/^(\d+)h$/);
+          const sr = seg.match(/^(\d{1,2})x(\d{1,2})$/);
+          const h = seg.match(/^(\d{1,3})h$/);
           if (sr) {
-            sets = Number(sr[1]);
-            reps = Number(sr[2]);
+            sets = clampInt(sr[1], 1, 20, sets);
+            reps = clampInt(sr[2], 1, 50, reps);
           } else if (h) {
-            hold = Number(h[1]);
+            hold = clampInt(h[1], 0, 120, hold);
           }
         }
 
@@ -185,7 +198,7 @@ window.GoPhysioCodec = (function () {
           reps,
           hold,
           side: shortToSide(sideCode, ex),
-          note: notesByPos[pos] || "",
+          note: notesByPos.get(pos) || "",
           instructions: ex.instructions || [],
           common_mistakes: ex.common_mistakes || [],
           stop_if: ex.stop_if || "",
@@ -202,37 +215,52 @@ window.GoPhysioCodec = (function () {
     };
   }
 
-  // Legacy v1 base64 decoder (backwards compatibility)
+  // Hardened backwards-compatible v1 base64 decoder
   function decodePlanV1(encoded, catalog) {
+    if (!encoded || encoded.length > MAX_HASH_LEN) return null;
     const raw = JSON.parse(fromBase64Url(encoded));
-    const items = (raw.i || []).map((entry) => {
-      if (!Array.isArray(entry)) return null;
-      const [idx, sets, reps, hold, sideCode, note] = entry;
-      const ex = catalog[idx];
-      if (!ex) return null;
-      return {
-        id: ex.id,
-        name: ex.name,
-        body_region: ex.body_region,
-        body_region_label: ex.body_region_label,
-        position: ex.position,
-        position_label: ex.position_label,
-        equipment: ex.equipment || ["none"],
-        sets: sets || 3,
-        reps: reps || 10,
-        hold: hold || 0,
-        side: V1_TO_SIDE[sideCode] || sideCode || "Both sides",
-        note: note || "",
-        instructions: ex.instructions || [],
-        common_mistakes: ex.common_mistakes || [],
-        stop_if: ex.stop_if || "",
-        isCustom: false
-      };
-    }).filter(Boolean);
+    if (!raw || typeof raw !== "object" || !Array.isArray(raw.i)) return null;
+
+    const items = raw.i
+      .slice(0, MAX_ITEMS)
+      .map((entry) => {
+        if (!Array.isArray(entry)) return null;
+        const idx = Number(entry[0]);
+        if (!Number.isInteger(idx) || idx < 0 || idx >= catalog.length) return null;
+        const ex = catalog[idx];
+        const def = ex.default_prescription || {};
+        const sideKey = typeof entry[4] === "string" ? entry[4] : "";
+        const safeSide = Object.prototype.hasOwnProperty.call(V1_TO_SIDE, sideKey)
+          ? V1_TO_SIDE[sideKey]
+          : shortToSide(defaultSideShort(ex), ex);
+
+        return {
+          id: ex.id,
+          name: ex.name,
+          body_region: ex.body_region,
+          body_region_label: ex.body_region_label,
+          position: ex.position,
+          position_label: ex.position_label,
+          equipment: ex.equipment || ["none"],
+          sets: clampInt(entry[1], 1, 20, def.sets || 3),
+          reps: clampInt(entry[2], 1, 50, def.reps || 10),
+          hold: clampInt(entry[3], 0, 120, def.hold_seconds || 0),
+          side: safeSide,
+          note: sanitizeText(entry[5], MAX_NOTE_LEN),
+          instructions: ex.instructions || [],
+          common_mistakes: ex.common_mistakes || [],
+          stop_if: ex.stop_if || "",
+          isCustom: false
+        };
+      })
+      .filter(Boolean);
+
+    if (!items.length) return null;
 
     return {
-      patientName: raw.p || "Patient",
-      doctorName: raw.d || "",
+      patientName: sanitizeText(raw.p, MAX_NAME_LEN) || "Patient",
+      doctorName: sanitizeText(raw.d, MAX_NAME_LEN),
+      doctorPhone: "",
       items
     };
   }
@@ -248,6 +276,9 @@ window.GoPhysioCodec = (function () {
 
   function parseRouteFromHash(catalog) {
     const hash = window.location.hash || "";
+    if (hash.length > MAX_HASH_LEN) {
+      return { view: "invalid", plan: null, slug: "" };
+    }
     if (!hash || hash === "#" || hash === "#/" || hash.startsWith("#/doctor")) {
       return { view: "doctor", plan: null, slug: "" };
     }
@@ -266,7 +297,9 @@ window.GoPhysioCodec = (function () {
       }
       if (params.get("d")) {
         const plan = decodePlanV1(params.get("d"), catalog);
-        return { view: "patient", plan, slug };
+        return plan
+          ? { view: "patient", plan, slug }
+          : { view: "invalid", plan: null, slug };
       }
       return { view: "doctor", plan: null, slug };
     } catch (err) {
@@ -277,6 +310,9 @@ window.GoPhysioCodec = (function () {
 
   return {
     slugifyName,
+    normalizePhone,
+    clampInt,
+    sanitizeText,
     encodeCompactParams,
     decodeCompactParams,
     buildShareUrl,

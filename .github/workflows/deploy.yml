@@ -7,8 +7,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: "pages"
@@ -16,6 +14,10 @@ concurrency:
 
 jobs:
   deploy:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -23,12 +25,23 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Stage public runtime assets only (excludes docs and audit files)
+        run: |
+          mkdir -p _site/app _site/animations _site/data
+          cp index.html robots.txt .nojekyll _site/
+          cp app/app.js app/codec.js app/styles.css _site/app/
+          cp animations/engine.js animations/shoulder.js animations/knee.js animations/gallery.html _site/animations/
+          cp data/bundle.js _site/data/
+          if [ -d prashant-gogate ]; then cp -r prashant-gogate _site/; fi
+          if [ -d prashant-gokte ]; then cp -r prashant-gokte _site/; fi
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "_site"
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

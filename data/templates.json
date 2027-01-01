@@ -1,54 +1,192 @@
 [
   {
-    "id": "template_frozen_shoulder_starter",
-    "name": "Frozen Shoulder \u2014 Core Mobility",
+    "id": "tpl_fs_freezing_gentle",
+    "name": "Frozen Shoulder — Freezing Stage (Pain-Relief Gentle)",
     "body_region": "shoulder",
-    "description": "Gentle starter routine for adhesive capsulitis (frozen shoulder) focusing on pain-free range of motion.",
+    "stage": "Early / Painful",
+    "tags": ["adhesive capsulitis", "acute", "gentle", "painful", "codman", "stage 1"],
+    "description": "Ultra-gentle passive & low-load mobility to calm pain without aggravating the capsule.",
     "exercises": [
-      {
-        "exercise_id": "shoulder_pendulum_swings"
-      },
-      {
-        "exercise_id": "shoulder_table_slides"
-      },
-      {
-        "exercise_id": "shoulder_wall_slides"
-      },
-      {
-        "exercise_id": "shoulder_wand_flexion"
-      },
-      {
-        "exercise_id": "shoulder_wand_external_rotation"
-      },
-      {
-        "exercise_id": "shoulder_scapular_squeezes"
-      }
+      { "exercise_id": "shoulder_pendulum_swings", "sets": 2, "reps": 15, "hold": 0 },
+      { "exercise_id": "shoulder_table_slides", "sets": 2, "reps": 8, "hold": 3 },
+      { "exercise_id": "shoulder_wand_flexion", "sets": 2, "reps": 8, "hold": 3 },
+      { "exercise_id": "shoulder_scapular_squeezes", "sets": 2, "reps": 10, "hold": 5 }
     ]
   },
   {
-    "id": "template_knee_rehab_starter",
-    "name": "Knee Rehab \u2014 Mobility & Quad Starter",
-    "body_region": "knee",
-    "description": "Foundational starter protocol for knee pain, osteoarthritis, or early post-op recovery.",
+    "id": "tpl_fs_core_mobility",
+    "name": "Frozen Shoulder — Core Mobility (Frozen Stage)",
+    "body_region": "shoulder",
+    "stage": "Mid / Stiff",
+    "tags": ["frozen shoulder", "stiff", "rom", "overhead", "stage 2", "core"],
+    "description": "Balanced 6-exercise daily routine targeting forward reach, elevation, and external rotation.",
     "exercises": [
-      {
-        "exercise_id": "knee_quad_sets"
-      },
-      {
-        "exercise_id": "knee_heel_slides"
-      },
-      {
-        "exercise_id": "knee_straight_leg_raise"
-      },
-      {
-        "exercise_id": "knee_short_arc_quads"
-      },
-      {
-        "exercise_id": "knee_seated_knee_extension"
-      },
-      {
-        "exercise_id": "knee_standing_calf_raises"
-      }
+      { "exercise_id": "shoulder_pendulum_swings", "sets": 2, "reps": 15, "hold": 0 },
+      { "exercise_id": "shoulder_table_slides", "sets": 2, "reps": 10, "hold": 5 },
+      { "exercise_id": "shoulder_wall_slides", "sets": 2, "reps": 10, "hold": 5 },
+      { "exercise_id": "shoulder_wand_flexion", "sets": 2, "reps": 10, "hold": 5 },
+      { "exercise_id": "shoulder_wand_external_rotation", "sets": 2, "reps": 10, "hold": 5 },
+      { "exercise_id": "shoulder_scapular_squeezes", "sets": 3, "reps": 10, "hold": 5 }
+    ]
+  },
+  {
+    "id": "tpl_fs_thawing_strength",
+    "name": "Frozen Shoulder — Thawing Stage (Stretch & Strength)",
+    "body_region": "shoulder",
+    "stage": "Late / Recovery",
+    "tags": ["thawing", "stage 3", "band", "rotator cuff", "towel", "behind back"],
+    "description": "End-range capsule stretching plus gentle rotator cuff strengthening to restore full reach.",
+    "exercises": [
+      { "exercise_id": "shoulder_wall_slides", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "shoulder_towel_internal_rotation_stretch", "sets": 2, "reps": 5, "hold": 15 },
+      { "exercise_id": "shoulder_doorway_pec_stretch", "sets": 2, "reps": 3, "hold": 20 },
+      { "exercise_id": "shoulder_band_external_rotation", "sets": 3, "reps": 12, "hold": 3 },
+      { "exercise_id": "shoulder_scapular_squeezes", "sets": 3, "reps": 12, "hold": 5 }
+    ]
+  },
+  {
+    "id": "tpl_fs_full_10",
+    "name": "Frozen Shoulder — Complete 10-Exercise Library",
+    "body_region": "shoulder",
+    "stage": "Comprehensive",
+    "tags": ["all shoulder", "complete", "full", "10 exercises"],
+    "description": "All 10 Frozen Shoulder exercises from passive swings through isometric & band strengthening.",
+    "exercises": [
+      { "exercise_id": "shoulder_pendulum_swings" },
+      { "exercise_id": "shoulder_table_slides" },
+      { "exercise_id": "shoulder_wall_slides" },
+      { "exercise_id": "shoulder_wand_flexion" },
+      { "exercise_id": "shoulder_wand_external_rotation" },
+      { "exercise_id": "shoulder_towel_internal_rotation_stretch" },
+      { "exercise_id": "shoulder_scapular_squeezes" },
+      { "exercise_id": "shoulder_isometric_external_rotation" },
+      { "exercise_id": "shoulder_band_external_rotation" },
+      { "exercise_id": "shoulder_doorway_pec_stretch" }
+    ]
+  },
+  {
+    "id": "tpl_rotator_cuff_starter",
+    "name": "Rotator Cuff Tendinitis — Isometric & Band Starter",
+    "body_region": "shoulder",
+    "stage": "Strength",
+    "tags": ["rotator cuff", "impingement", "supraspinatus", "tendon", "isometric", "band"],
+    "description": "Safe scapular control, pain-free wall isometrics, and controlled external rotation.",
+    "exercises": [
+      { "exercise_id": "shoulder_pendulum_swings", "sets": 2, "reps": 10, "hold": 0 },
+      { "exercise_id": "shoulder_scapular_squeezes", "sets": 3, "reps": 12, "hold": 5 },
+      { "exercise_id": "shoulder_isometric_external_rotation", "sets": 3, "reps": 8, "hold": 5 },
+      { "exercise_id": "shoulder_band_external_rotation", "sets": 3, "reps": 12, "hold": 3 },
+      { "exercise_id": "shoulder_doorway_pec_stretch", "sets": 2, "reps": 3, "hold": 20 }
+    ]
+  },
+  {
+    "id": "tpl_desk_posture_shoulder",
+    "name": "Rounded Shoulders & Desk Stiffness Relief",
+    "body_region": "shoulder",
+    "stage": "Posture",
+    "tags": ["posture", "desk", "pec stretch", "upper back", "office"],
+    "description": "Opens tight chest muscles and wakes up postural shoulder-blade stabilizers.",
+    "exercises": [
+      { "exercise_id": "shoulder_doorway_pec_stretch", "sets": 2, "reps": 3, "hold": 20 },
+      { "exercise_id": "shoulder_scapular_squeezes", "sets": 3, "reps": 12, "hold": 5 },
+      { "exercise_id": "shoulder_wall_slides", "sets": 2, "reps": 10, "hold": 3 },
+      { "exercise_id": "shoulder_towel_internal_rotation_stretch", "sets": 2, "reps": 5, "hold": 10 }
+    ]
+  },
+  {
+    "id": "tpl_knee_tkr_week1",
+    "name": "Post-TKR / Knee Surgery — Early Bed Mobility (Week 1–2)",
+    "body_region": "knee",
+    "stage": "Post-Op Early",
+    "tags": ["tkr", "total knee replacement", "post op", "surgery", "bed", "acl early", "swelling"],
+    "description": "Gentle lying-down activation to wake up the quadriceps and regain early knee bending.",
+    "exercises": [
+      { "exercise_id": "knee_quad_sets", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_heel_slides", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_short_arc_quads", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_straight_leg_raise", "sets": 2, "reps": 10, "hold": 3 }
+    ]
+  },
+  {
+    "id": "tpl_knee_oa_starter",
+    "name": "Knee Osteoarthritis (OA) — Senior Joint-Friendly Starter",
+    "body_region": "knee",
+    "stage": "OA / Senior",
+    "tags": ["oa", "osteoarthritis", "arthritis", "senior", "elderly", "knee pain", "core"],
+    "description": "Low-impact quad & calf strengthening to reduce knee joint load during walking and stairs.",
+    "exercises": [
+      { "exercise_id": "knee_quad_sets", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_heel_slides", "sets": 2, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_seated_knee_extension", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_straight_leg_raise", "sets": 3, "reps": 10, "hold": 3 },
+      { "exercise_id": "knee_mini_squats", "sets": 2, "reps": 10, "hold": 3 },
+      { "exercise_id": "knee_standing_calf_raises", "sets": 2, "reps": 12, "hold": 3 }
+    ]
+  },
+  {
+    "id": "tpl_knee_acl_phase2",
+    "name": "ACL / Meniscus Rehab — Standing Control & Lockout",
+    "body_region": "knee",
+    "stage": "Mid Rehab",
+    "tags": ["acl", "meniscus", "ligament", "tke", "band", "vmo", "lockout"],
+    "description": "Restores terminal knee extension, quad endurance, and controlled single-leg stair loading.",
+    "exercises": [
+      { "exercise_id": "knee_straight_leg_raise", "sets": 3, "reps": 12, "hold": 3 },
+      { "exercise_id": "knee_terminal_knee_extension", "sets": 3, "reps": 15, "hold": 3 },
+      { "exercise_id": "knee_mini_squats", "sets": 3, "reps": 12, "hold": 3 },
+      { "exercise_id": "knee_wall_sits", "sets": 3, "reps": 5, "hold": 15 },
+      { "exercise_id": "knee_step_ups", "sets": 3, "reps": 10, "hold": 0 },
+      { "exercise_id": "knee_standing_calf_raises", "sets": 3, "reps": 15, "hold": 3 }
+    ]
+  },
+  {
+    "id": "tpl_knee_pfps_runners",
+    "name": "Runner's Knee (Patellofemoral Pain) — Quad & Stair Control",
+    "body_region": "knee",
+    "stage": "Sports / Active",
+    "tags": ["runners knee", "pfps", "patellofemoral", "anterior knee", "stairs", "squat"],
+    "description": "Isometric pain relief followed by controlled knee tracking and functional step loading.",
+    "exercises": [
+      { "exercise_id": "knee_short_arc_quads", "sets": 3, "reps": 12, "hold": 5 },
+      { "exercise_id": "knee_terminal_knee_extension", "sets": 3, "reps": 12, "hold": 3 },
+      { "exercise_id": "knee_wall_sits", "sets": 3, "reps": 4, "hold": 20 },
+      { "exercise_id": "knee_step_ups", "sets": 3, "reps": 10, "hold": 0 },
+      { "exercise_id": "knee_standing_calf_raises", "sets": 3, "reps": 15, "hold": 3 }
+    ]
+  },
+  {
+    "id": "tpl_knee_chair_bed_only",
+    "name": "Knee Rehab — Non-Weight-Bearing (Bed & Chair Only)",
+    "body_region": "knee",
+    "stage": "Low Load",
+    "tags": ["bed", "chair", "seated", "non weight bearing", "no standing", "easy"],
+    "description": "Zero standing required—ideal when standing weight-bearing triggers sharp knee pain.",
+    "exercises": [
+      { "exercise_id": "knee_quad_sets", "sets": 3, "reps": 10, "hold": 10 },
+      { "exercise_id": "knee_heel_slides", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_short_arc_quads", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_straight_leg_raise", "sets": 3, "reps": 10, "hold": 5 },
+      { "exercise_id": "knee_seated_knee_extension", "sets": 3, "reps": 10, "hold": 5 }
+    ]
+  },
+  {
+    "id": "tpl_knee_full_10",
+    "name": "Knee Rehab — Complete 10-Exercise Library",
+    "body_region": "knee",
+    "stage": "Comprehensive",
+    "tags": ["all knee", "complete", "full", "10 exercises"],
+    "description": "All 10 Knee exercises from bed quad sets through standing squats, wall sits, and step-ups.",
+    "exercises": [
+      { "exercise_id": "knee_quad_sets" },
+      { "exercise_id": "knee_heel_slides" },
+      { "exercise_id": "knee_straight_leg_raise" },
+      { "exercise_id": "knee_short_arc_quads" },
+      { "exercise_id": "knee_seated_knee_extension" },
+      { "exercise_id": "knee_terminal_knee_extension" },
+      { "exercise_id": "knee_mini_squats" },
+      { "exercise_id": "knee_wall_sits" },
+      { "exercise_id": "knee_step_ups" },
+      { "exercise_id": "knee_standing_calf_raises" }
     ]
   }
 ]

@@ -6,14 +6,14 @@
 
 window.GoPhysioEngine = (function () {
   const SVG_NS = "http://www.w3.org/2000/svg";
-  const REGISTRY = {};
+  const REGISTRY = Object.create(null);
 
   function register(id, definition) {
     REGISTRY[id] = definition;
   }
 
   function get(id) {
-    return REGISTRY[id] || null;
+    return Object.prototype.hasOwnProperty.call(REGISTRY, id) ? REGISTRY[id] : null;
   }
 
   function listIds() {
@@ -176,9 +176,17 @@ window.GoPhysioEngine = (function () {
    * callbacks: { onState({ label, badge, dotType, cyclePct }) }
    */
   function mount(svgEl, exerciseId, options) {
-    const def = REGISTRY[exerciseId];
+    const def = get(exerciseId);
     if (!def) {
-      svgEl.innerHTML = `<text x="140" y="125" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Animation not found: ${exerciseId}</text>`;
+      svgEl.textContent = "";
+      const txt = document.createElementNS(SVG_NS, "text");
+      txt.setAttribute("x", "140");
+      txt.setAttribute("y", "125");
+      txt.setAttribute("text-anchor", "middle");
+      txt.setAttribute("fill", "var(--muted-foreground)");
+      txt.setAttribute("font-size", "12");
+      txt.textContent = "Animation preview unavailable";
+      svgEl.appendChild(txt);
       return { destroy() {}, setPlaying() {}, setSpeed() {}, setGuides() {}, setHoldSeconds() {} };
     }
 
