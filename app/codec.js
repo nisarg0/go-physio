@@ -117,6 +117,10 @@ window.GoPhysioCodec = (function () {
       const cleanDoc = plan.doctorName.trim().replace(/\s+/g, "-");
       parts.push(`by=${encodeURIComponent(cleanDoc)}`);
     }
+    if (plan.doctorPhone && plan.doctorPhone.trim()) {
+      const digits = plan.doctorPhone.replace(/[^\d+]/g, "");
+      if (digits) parts.push(`ph=${encodeURIComponent(digits)}`);
+    }
     if (notes.length) {
       parts.push(`n=${encodeURIComponent(notes.join("|"))}`);
     }
@@ -126,6 +130,7 @@ window.GoPhysioCodec = (function () {
   function decodeCompactParams(slug, params, catalog) {
     const exParam = params.get("ex") || "";
     const byParam = (params.get("by") || "").replace(/-/g, " ").trim();
+    const phParam = (params.get("ph") || "").trim();
     const notesParam = params.get("n") || "";
 
     const notesByPos = {};
@@ -192,6 +197,7 @@ window.GoPhysioCodec = (function () {
     return {
       patientName: unslugifyName(slug),
       doctorName: byParam,
+      doctorPhone: phParam,
       items
     };
   }
