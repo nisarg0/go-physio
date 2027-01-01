@@ -1,0 +1,54 @@
+[
+  {
+    "id": "template_frozen_shoulder_starter",
+    "name": "Frozen Shoulder \u2014 Core Mobility",
+    "body_region": "shoulder",
+    "description": "Gentle starter routine for adhesive capsulitis (frozen shoulder) focusing on pain-free range of motion.",
+    "exercises": [
+      {
+        "exercise_id": "shoulder_pendulum_swings"
+      },
+      {
+        "exercise_id": "shoulder_table_slides"
+      },
+      {
+        "exercise_id": "shoulder_wall_slides"
+      },
+      {
+        "exercise_id": "shoulder_wand_flexion"
+      },
+      {
+        "exercise_id": "shoulder_wand_external_rotation"
+      },
+      {
+        "exercise_id": "shoulder_scapular_squeezes"
+      }
+    ]
+  },
+  {
+    "id": "template_knee_rehab_starter",
+    "name": "Knee Rehab \u2014 Mobility & Quad Starter",
+    "body_region": "knee",
+    "description": "Foundational starter protocol for knee pain, osteoarthritis, or early post-op recovery.",
+    "exercises": [
+      {
+        "exercise_id": "knee_quad_sets"
+      },
+      {
+        "exercise_id": "knee_heel_slides"
+      },
+      {
+        "exercise_id": "knee_straight_leg_raise"
+      },
+      {
+        "exercise_id": "knee_short_arc_quads"
+      },
+      {
+        "exercise_id": "knee_seated_knee_extension"
+      },
+      {
+        "exercise_id": "knee_standing_calf_raises"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "neck_chin_tucks",
+    "name": "Chin Tucks",
+    "aliases": ["cervical retraction", "double chin exercise", "deep neck flexor activation"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "stability",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Sit tall with your shoulders relaxed and eyes looking straight ahead.",
+      "Gently glide your chin straight backward, as if making a soft double chin, keeping your eyes level.",
+      "Hold for the prescribed count, then relax smoothly back to the starting position."
+    ],
+    "common_mistakes": [
+      "Tipping your chin down toward your chest instead of gliding straight back.",
+      "Shrugging your shoulders up toward your ears while tucking."
+    ],
+    "stop_if": "Dizziness, headache worsening, or tingling into the arms or hands.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated chin tucks cervical retraction proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_supine_chin_tuck_lift",
+    "name": "Lying Chin Tuck (Deep Neck Hold)",
+    "aliases": ["supine DNF", "deep neck flexor hold", "lying chin nod"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "stability",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["towel"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie on your back with knees bent and a thin folded towel under the back of your head.",
+      "Gently nod your chin slightly downward as if saying 'yes', flattening the curve of the back of your neck.",
+      "Keep the back of your head resting lightly on the towel (do not lift your head off) and breathe steadily during the hold."
+    ],
+    "common_mistakes": [
+      "Lifting the entire head off the floor and straining the front neck muscles.",
+      "Clenching the jaw or holding your breath during the contraction."
+    ],
+    "stop_if": "Sharp neck pain, dizziness, or radiating pain down either arm.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy supine deep neck flexor chin nod exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_upper_trapezius_stretch",
+    "name": "Upper Trapezius Stretch",
+    "aliases": ["upper trap stretch", "side neck stretch", "ear to shoulder stretch"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "stretching",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Sit upright on a chair and hold the edge of the seat with the hand on the side you are stretching to keep that shoulder down.",
+      "Gently tilt your opposite ear toward your opposite shoulder until you feel a comfortable pull along the side of your neck.",
+      "Optionally rest your free hand lightly on top of your head for gentle extra weight — never yank or pull hard."
+    ],
+    "common_mistakes": [
+      "Letting the stretched shoulder hike upward toward the ear.",
+      "Pulling aggressively on the head with the hand instead of using gentle weight."
+    ],
+    "stop_if": "Pinching pain on the compressed side of the neck or tingling into the arm.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated upper trapezius neck stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_levator_scapulae_stretch",
+    "name": "Levator Scapulae Stretch",
+    "aliases": ["armpit sniff stretch", "back-side neck stretch", "levator scap stretch"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "stretching",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Sit upright and anchor the hand on the tight side under your thigh or on the chair edge.",
+      "Turn your head about 45 degrees toward the opposite side, then gently nod your chin down toward your opposite armpit.",
+      "Rest your opposite hand lightly on the back of your head to deepen the gentle stretch along the back-side of your neck."
+    ],
+    "common_mistakes": [
+      "Rounding the entire upper back forward instead of isolating the neck.",
+      "Forcing the head down aggressively with your hand."
+    ],
+    "stop_if": "Sharp pain in the neck or numbness traveling down the shoulder blade or arm.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy levator scapulae stretch sitting proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_gentle_cervical_rotation",
+    "name": "Gentle Neck Rotation",
+    "aliases": ["cervical AROM rotation", "neck turns", "look left and right"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Sit upright with your shoulders relaxed and chin level.",
+      "Slowly turn your head to look over one shoulder within a comfortable, pain-free range.",
+      "Pause briefly, return smoothly to center, and repeat to the other side."
+    ],
+    "common_mistakes": [
+      "Twisting your shoulders and trunk along with your head.",
+      "Moving too quickly or forcing past a sharp end-range block."
+    ],
+    "stop_if": "Dizziness, visual changes, or sharp catching pain when turning.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy cervical active range of motion neck rotation exercise",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_cervical_side_bend",
+    "name": "Gentle Neck Side-Bend",
+    "aliases": ["cervical lateral flexion", "ear to shoulder tilt"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Sit tall with both shoulders relaxed down and nose pointing straight ahead.",
+      "Slowly tilt your right ear toward your right shoulder without turning your face.",
+      "Return gently to upright and repeat toward your left shoulder."
+    ],
+    "common_mistakes": [
+      "Raising the shoulder up to meet the ear.",
+      "Rotating the chin upward or downward instead of tilting cleanly sideways."
+    ],
+    "stop_if": "Sharp pinching pain in the neck or tingling into the arm.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy gentle cervical lateral flexion side bend exercise",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_isometric_flexion",
+    "name": "Neck Isometric Flexion",
+    "aliases": ["isometric cervical flexion", "forehead press", "static neck push forward"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Sit tall and place the palm of your hand flat against your forehead.",
+      "Gently press your forehead forward into your palm at about 30% effort while your hand prevents any movement.",
+      "Hold steadily while breathing normally, then slowly release the pressure."
+    ],
+    "common_mistakes": [
+      "Pushing at maximum force — gentle, controlled resistance is safer and more effective.",
+      "Holding your breath or letting your head actually nod forward."
+    ],
+    "stop_if": "Headache, dizziness, or sharp pain in the neck.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy cervical isometric flexion forehead press proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_isometric_extension",
+    "name": "Neck Isometric Extension",
+    "aliases": ["isometric cervical extension", "back of head press", "static neck push back"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Sit tall with your chin slightly tucked and clasp your hands lightly behind the back of your head.",
+      "Gently press the back of your head backward into your hands at about 30% effort without letting your head move.",
+      "Keep breathing calmly during the hold, then relax gradually."
+    ],
+    "common_mistakes": [
+      "Poking the chin upward while pressing backward.",
+      "Pushing too hard and tensing the shoulders."
+    ],
+    "stop_if": "Dizziness, headache, or sharp pain at the base of the skull.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy cervical isometric extension exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_isometric_side_bend",
+    "name": "Neck Isometric Side-Bend",
+    "aliases": ["isometric lateral flexion", "side of head press", "static side neck hold"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Sit tall and place the palm of your hand against the side of your head just above your ear.",
+      "Gently push your head sideways into your palm at light-to-moderate effort while keeping your head completely still.",
+      "Hold with relaxed breathing, then gently release."
+    ],
+    "common_mistakes": [
+      "Leaning the torso sideways or shrugging the pushing shoulder.",
+      "Letting the neck tilt instead of holding it neutral."
+    ],
+    "stop_if": "Sharp neck pain or tingling radiating into the arm.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy cervical isometric side bend lateral flexion proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "neck_isometric_rotation",
+    "name": "Neck Isometric Rotation",
+    "aliases": ["isometric cervical rotation", "temple press", "static neck turn resistance"],
+    "body_region": "neck",
+    "body_region_label": "Neck",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Sit upright and place your fingertips or palm gently on the side of your forehead near your temple.",
+      "Try to gently turn your head into your hand at about 30% effort while your hand blocks any rotation.",
+      "Hold steadily while breathing normally, then ease off slowly."
+    ],
+    "common_mistakes": [
+      "Pushing too forcefully against the temple or jaw.",
+      "Allowing the head to actually rotate or tilt."
+    ],
+    "stop_if": "Dizziness, jaw discomfort, or sharp neck pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy cervical isometric rotation exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_pendulum_swings",
+    "name": "Pendulum Swings",
+    "aliases": ["Codman's exercise", "Codman pendulum", "arm circles dangling"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "mobility",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["table"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 15,
+      "hold_seconds": 0,
+      "frequency_per_day": 3,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Stand beside a sturdy table or chair and lean forward slightly, supporting your weight with your unaffected hand.",
+      "Let your affected arm hang completely loose and heavy straight toward the floor.",
+      "Gently shift your body weight in small circles or forward-and-back so your arm swings passively like a pendulum."
+    ],
+    "common_mistakes": [
+      "Actively lifting or swinging the arm using the shoulder muscles instead of letting momentum move it.",
+      "Making huge, fast circles that irritate the joint."
+    ],
+    "stop_if": "Sharp catching pain in the shoulder joint or dizziness from leaning forward.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy Codman shoulder pendulum swings exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_table_slides",
+    "name": "Table Slides",
+    "aliases": ["seated shoulder flexion slide", "towel table slide", "active assisted flexion"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["table", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Sit facing a smooth table with a small folded towel under your affected hand and forearm.",
+      "Gently slide the towel forward across the table by leaning your chest slightly forward until you feel a mild stretch in the shoulder.",
+      "Hold briefly at a comfortable stretch, then slide slowly back upright."
+    ],
+    "common_mistakes": [
+      "Hiking the shoulder up toward the ear while sliding forward.",
+      "Pushing into sharp pain instead of a gentle stretch."
+    ],
+    "stop_if": "Sharp pinching pain at the front or top of the shoulder.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated shoulder table slides towel flexion proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_wall_slides",
+    "name": "Wall Slides",
+    "aliases": ["wall walk", "wall climb", "serratus wall slide"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "mobility",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 3,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Stand facing a wall about an arm's length away with a small towel under your hand (or use your forearm against the wall).",
+      "Slowly slide your hand upward along the wall as high as comfortable while stepping slightly closer if needed.",
+      "Pause briefly at the top without shrugging, then slide back down slowly with control."
+    ],
+    "common_mistakes": [
+      "Arching your lower back backward to make it feel like the arm is going higher.",
+      "Shrugging the shoulder up toward your ear during the slide."
+    ],
+    "stop_if": "Sharp pinching pain on top of the shoulder when lifting.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy shoulder wall slides flexion mobility proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_wand_flexion",
+    "name": "Wand Shoulder Flexion",
+    "aliases": ["stick flexion", "broomstick overhead lift", "AAROM flexion", "cane flexion"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "mobility",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["wand_or_broomstick"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Lie on your back holding a broomstick, umbrella, or wand with both hands shoulder-width apart, palms facing down.",
+      "Use your stronger arm to gently guide both arms up and overhead toward the floor behind you while keeping elbows mostly straight.",
+      "Hold at a comfortable stretch, then slowly lower back to your thighs."
+    ],
+    "common_mistakes": [
+      "Flaring the ribcage and arching the lower back off the mat to gain range.",
+      "Letting the painful shoulder tense up instead of letting the good arm assist."
+    ],
+    "stop_if": "Sharp shoulder joint pain or pinching at the top of the lift.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy supine wand cane shoulder flexion exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_wand_external_rotation",
+    "name": "Wand External Rotation",
+    "aliases": ["stick ER", "cane external rotation", "AAROM external rotation"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "mobility",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["wand_or_broomstick", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Lie on your back with a small rolled towel under your affected upper arm and your elbow bent to 90 degrees against your side.",
+      "Hold a stick or wand across your stomach with your affected palm facing up (or thumb pointing up) and your other hand gripping the opposite end.",
+      "Use your unaffected arm to gently push the wand sideways, rotating your affected forearm outward while keeping your elbow tucked."
+    ],
+    "common_mistakes": [
+      "Letting the affected elbow drift away from the side of your body.",
+      "Twisting the torso instead of rotating purely at the shoulder joint."
+    ],
+    "stop_if": "Sharp pain in the front of the shoulder or a feeling of instability.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy supine wand cane shoulder external rotation proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_towel_internal_rotation_stretch",
+    "name": "Behind-the-Back Towel Stretch",
+    "aliases": ["towel IR stretch", "internal rotation towel stretch", "frozen shoulder towel stretch"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "stretching",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 5,
+      "hold_seconds": 15,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Drape a bath towel over your unaffected shoulder and hold the top end in front with your good hand.",
+      "Reach your affected hand behind your lower back to hold the bottom end of the towel.",
+      "Gently pull upward with your good hand to glide your affected hand slowly up your back until you feel a mild stretch."
+    ],
+    "common_mistakes": [
+      "Tugging aggressively with the top hand into sharp front-of-shoulder pain.",
+      "Rolling the affected shoulder forward and slouching your upper back."
+    ],
+    "stop_if": "Sharp pinching pain at the front of the shoulder.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy behind the back towel shoulder internal rotation stretch",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_scapular_squeezes",
+    "name": "Shoulder Blade Squeezes",
+    "aliases": ["scapular retraction", "scap squeezes", "pinch shoulder blades"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "stability",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Sit or stand tall with your arms resting comfortably at your sides.",
+      "Gently draw your shoulder blades back and slightly down, as if tucking them into your back pockets.",
+      "Hold the gentle squeeze without tensing your neck, then relax smoothly."
+    ],
+    "common_mistakes": [
+      "Shrugging the shoulders upward toward the ears instead of squeezing down and back.",
+      "Thrusting the ribs forward and over-arching the lower back."
+    ],
+    "stop_if": "Pinching pain between the shoulder blades or neck spasm.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy scapular squeezes retraction exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_isometric_external_rotation",
+    "name": "Isometric External Rotation",
+    "aliases": ["wall ER isometric", "static rotator cuff push out"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Stand sideways next to a wall or doorframe with a small rolled towel tucked between your affected elbow and ribs, elbow bent at 90 degrees.",
+      "Place the back of your wrist and forearm lightly against the wall.",
+      "Gently press the back of your wrist outward into the wall at 30–50% effort without moving your body, hold, and slowly release."
+    ],
+    "common_mistakes": [
+      "Leaning your body weight into the wall instead of rotating from the shoulder.",
+      "Letting the elbow flare away from your side."
+    ],
+    "stop_if": "Sharp pain in the shoulder joint during or immediately after pressing.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy isometric shoulder external rotation wall press proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_isometric_internal_rotation",
+    "name": "Isometric Internal Rotation",
+    "aliases": ["doorframe IR isometric", "static rotator cuff push in"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["doorway", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Stand in a doorway with your affected elbow bent at 90 degrees and a small towel tucked between your elbow and side.",
+      "Place the palm side of your wrist against the doorframe.",
+      "Gently press your palm inward into the frame at 30–50% effort while keeping your shoulder blade relaxed and steady."
+    ],
+    "common_mistakes": [
+      "Twisting your trunk to push harder instead of isolating the shoulder.",
+      "Hunching the shoulder forward during the push."
+    ],
+    "stop_if": "Sharp anterior shoulder pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy isometric shoulder internal rotation doorway proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_band_external_rotation",
+    "name": "Resistance Band External Rotation",
+    "aliases": ["theraband ER", "rotator cuff band pull", "elbow-tucked ER"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["resistance_band", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Anchor a light resistance band at elbow height and stand sideways with your affected arm on the outside.",
+      "Tuck a small rolled towel between your elbow and ribs with your elbow bent to 90 degrees.",
+      "Keeping your shoulder blade gently set, rotate your forearm slowly outward against the band, pause, and return with control."
+    ],
+    "common_mistakes": [
+      "Dropping the towel because the elbow pulls away from the body.",
+      "Bending the wrist backward or snapping the band quickly back to the start."
+    ],
+    "stop_if": "Sharp pinching pain in the shoulder or tendon discomfort that lingers.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy resistance band shoulder external rotation towel proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_band_rows",
+    "name": "Resistance Band Rows",
+    "aliases": ["theraband row", "standing scapular row", "pull-backs"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["resistance_band"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Anchor a resistance band at waist-to-chest height and hold one end in each hand, arms straight in front of you.",
+      "Stand tall and pull your elbows straight back past your ribs while gently squeezing your shoulder blades together.",
+      "Pause briefly with shoulders down away from your ears, then return slowly to the start."
+    ],
+    "common_mistakes": [
+      "Pulling the elbows too far behind the body so the shoulders roll forward.",
+      "Leaning backward with the lower back to pull the band."
+    ],
+    "stop_if": "Sharp pain in the front of the shoulder or neck tension headache.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing resistance band row scapular strength proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_wall_push_up_plus",
+    "name": "Wall Push-Up Plus",
+    "aliases": ["serratus wall push-up", "scapular protraction push-up", "wall press plus"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "stability",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand facing a wall with your palms flat at shoulder height and width, elbows straight and body slightly leaned in.",
+      "Perform a gentle push-up toward the wall, then push back until your elbows are straight.",
+      "At the top, add the 'plus': push your hands a little further into the wall so your shoulder blades wrap smoothly forward around your ribs."
+    ],
+    "common_mistakes": [
+      "Rounding the neck or poking the chin forward during the 'plus' push.",
+      "Sagging the lower back instead of keeping the body in a straight line."
+    ],
+    "stop_if": "Front shoulder pinching or wrist pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy wall push up plus serratus anterior exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_doorway_pec_stretch",
+    "name": "Doorway Chest Stretch",
+    "aliases": ["doorway pec stretch", "pectoralis stretch", "corner chest stretch"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "stretching",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["doorway"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand in an open doorway with your elbows bent at 90 degrees and forearms resting on either side of the frame (slightly below shoulder height).",
+      "Take one small step forward through the doorway until you feel a comfortable, open stretch across the front of your chest.",
+      "Keep your chin gently tucked and breathe slowly without arching your lower back."
+    ],
+    "common_mistakes": [
+      "Placing the elbows too high if the shoulder is sensitive or irritated.",
+      "Poking the head forward or overarching the lower back instead of stepping forward gently."
+    ],
+    "stop_if": "Numbness or tingling in the fingers, or sharp pinching in the front of the shoulder.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy doorway pec chest stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "shoulder_sleeper_stretch",
+    "name": "Modified Sleeper Stretch",
+    "aliases": ["sleeper stretch", "posterior shoulder capsule stretch", "side-lying IR stretch"],
+    "body_region": "shoulder",
+    "body_region_label": "Shoulder",
+    "goal": "stretching",
+    "position": "lying_on_side",
+    "position_label": "Lying on Side",
+    "equipment": ["pillow_or_rolled_towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 1,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Lie on your affected side with a pillow under your head, then roll slightly backward (about 30 degrees) so your weight rests on your shoulder blade rather than the tip of your shoulder.",
+      "Bring your bottom upper arm straight out in front of you (slightly below shoulder height) with your elbow bent to 90 degrees.",
+      "Use your top hand to gently guide your bottom wrist down toward the floor until you feel a mild stretch in the back of the shoulder."
+    ],
+    "common_mistakes": [
+      "Lying directly stacked on the point of the shoulder, which can cause front-of-shoulder pinching.",
+      "Forcing the wrist all the way to the floor aggressively."
+    ],
+    "stop_if": "Pinching or sharp pain in the front of the shoulder joint.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy modified sleeper stretch shoulder posterior capsule proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_open_book_rotation",
+    "name": "Open Book Thoracic Rotation",
+    "aliases": ["side-lying open book", "T-spine rotation", "book openers"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "mobility",
+    "position": "lying_on_side",
+    "position_label": "Lying on Side",
+    "equipment": ["pillow_or_rolled_towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 3,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Lie on your side with a pillow under your head, knees bent up to hip height, and both arms stacked straight out in front of you.",
+      "Keep your knees glued together as you lift your top arm and open your chest toward the ceiling and opposite side, following your hand with your eyes.",
+      "Take a relaxed breath at the open position, then slowly close the 'book' back to the start."
+    ],
+    "common_mistakes": [
+      "Letting the top knee lift and slide back, turning the stretch into a lower-back twist.",
+      "Forcing the back hand to touch the floor if the shoulder feels strained."
+    ],
+    "stop_if": "Sharp pain in the front of the shoulder or lower back.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy open book thoracic spine rotation exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_seated_thoracic_extension",
+    "name": "Seated Upper Back Extension",
+    "aliases": ["chair thoracic extension", "seated T-spine extension", "chair backbend"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Sit upright in a sturdy mid-back chair with your feet flat and hands lightly supporting the back of your neck (elbows pointing forward).",
+      "Gently lift your chest and arch your upper back over the top edge of the backrest while keeping your lower back steady.",
+      "Hold briefly with a calm exhale, then return smoothly to upright."
+    ],
+    "common_mistakes": [
+      "Dropping your head far backward and straining your neck instead of moving the upper back.",
+      "Pushing your stomach forward and over-arching only the lower back."
+    ],
+    "stop_if": "Dizziness, neck pain, or sharp pain in the lower back.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated chair thoracic extension upper back mobility proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_thread_the_needle",
+    "name": "Thread the Needle",
+    "aliases": ["quadruped thoracic rotation", "all-fours spine twist"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "mobility",
+    "position": "hands_and_knees",
+    "position_label": "Hands and Knees",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 3,
+      "frequency_per_day": 1,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Start on your hands and knees with wrists under shoulders and knees under hips.",
+      "Slide one arm palm-up underneath your chest through the gap between your opposite arm and thigh, lowering your shoulder gently toward the mat.",
+      "Pause for a relaxed breath, then press back up and optionally open that arm slightly outward."
+    ],
+    "common_mistakes": [
+      "Shifting the hips far sideways instead of keeping the pelvis centered.",
+      "Forcing the shoulder down onto the floor if upper back mobility is still stiff."
+    ],
+    "stop_if": "Sharp pain in the shoulder, neck, or knee when kneeling.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy thread the needle thoracic mobility exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_wall_angels",
+    "name": "Wall Angels",
+    "aliases": ["postural wall slides", "scapular wall angels", "snow angels on wall"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "mobility",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand with your back against a wall, feet stepped slightly forward, knees soft, and gently flatten your lower back toward the wall.",
+      "Raise your arms into a goal-post shape (elbows bent at 90 degrees) with the backs of your arms and hands resting gently toward the wall.",
+      "Slowly slide your arms upward as far as you can without your lower back arching away from the wall, then glide back down."
+    ],
+    "common_mistakes": [
+      "Flaring the ribs and arching the lower back off the wall to force the wrists flat.",
+      "Shrugging the shoulders up toward the ears as the arms rise."
+    ],
+    "stop_if": "Pinching in the top of the shoulder or numbness in the arms.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy wall angels posture thoracic mobility proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_prone_y_t_w_raises",
+    "name": "Prone Y-T-W Raises",
+    "aliases": ["prone I-Y-T-W", "floor scapular raises", "lower trap raises"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "strength",
+    "position": "lying_on_stomach",
+    "position_label": "Lying on Stomach",
+    "equipment": ["towel"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 3,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie face-down with a folded towel under your forehead so your neck stays straight and relaxed.",
+      "With thumbs pointing up, gently lift your arms just a few inches off the floor into a 'W' (elbows bent), a 'T' (arms straight out), and a 'Y' (arms angled overhead), pausing briefly in each shape.",
+      "Focus on drawing your shoulder blades gently down and together before lifting your arms."
+    ],
+    "common_mistakes": [
+      "Lifting the head and straining the neck upward while raising the arms.",
+      "Jerking the arms high off the floor by arching the lower back."
+    ],
+    "stop_if": "Sharp pinching in the shoulder (especially in the 'Y' position) or lower back pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy prone Y T W scapular strengthening exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_seated_thoracic_rotation",
+    "name": "Seated Spine Twist",
+    "aliases": ["seated thoracic rotation", "desk twist stretch", "chair trunk rotation"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 3,
+      "frequency_per_day": 2,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Sit tall near the front of a sturdy chair with knees together and arms crossed comfortably over your chest.",
+      "Keep your hips and knees pointing straight ahead as you smoothly rotate your ribcage and shoulders to one side.",
+      "Pause for a gentle breath, return to center, and rotate smoothly to the other side."
+    ],
+    "common_mistakes": [
+      "Letting one knee slide forward while twisting (which shifts motion into the hips).",
+      "Slouching the spine instead of sitting tall while rotating."
+    ],
+    "stop_if": "Sharp lower back pain or radiating discomfort.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated thoracic rotation spine twist proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_band_pull_aparts",
+    "name": "Resistance Band Pull-Aparts",
+    "aliases": ["theraband pull-aparts", "rhomboid pull", "mid-back band pull"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["resistance_band"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand tall holding a light resistance band in front of you at chest height with arms straight and palms facing up or inward.",
+      "Keep your shoulders relaxed down as you pull your hands apart until the band lightly touches your chest, squeezing your shoulder blades together.",
+      "Pause briefly, then return slowly with control without letting the band snap back."
+    ],
+    "common_mistakes": [
+      "Shrugging the shoulders up toward the ears during the pull.",
+      "Flaring the ribcage and arching the lower back."
+    ],
+    "stop_if": "Sharp shoulder joint pain or neck tightness.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy resistance band pull aparts posture exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "upper_back_prone_cobra",
+    "name": "Prone Cobra (Postural Lift)",
+    "aliases": ["prone back extension with thumbs out", "postural floor extension", "scapular setting on stomach"],
+    "body_region": "upper_back",
+    "body_region_label": "Upper Back",
+    "goal": "strength",
+    "position": "lying_on_stomach",
+    "position_label": "Lying on Stomach",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie face-down with your arms resting along your sides and forehead looking straight down at the mat.",
+      "Gently lift your chest just slightly off the mat while squeezing your shoulder blades together and rotating your thumbs outward toward the ceiling.",
+      "Keep your eyes looking down so your neck stays long, hold steadily, and lower smoothly."
+    ],
+    "common_mistakes": [
+      "Craning the head up to look forward, which compresses the neck.",
+      "Lifting too high and straining the lower back."
+    ],
+    "stop_if": "Lower back pinching or neck pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy prone cobra upper back posture exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_pelvic_tilts",
+    "name": "Pelvic Tilts",
+    "aliases": ["posterior pelvic tilt", "PPT", "back flattening exercise"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "mobility",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie on your back with your knees bent and feet flat on the bed or mat, hip-width apart.",
+      "Gently tighten your lower abdominal muscles and roll your pelvis slightly backward so the small of your back flattens softly into the surface.",
+      "Hold while breathing normally, then relax back to your natural neutral curve."
+    ],
+    "common_mistakes": [
+      "Lifting your hips off the floor like a bridge instead of keeping your tailbone resting down.",
+      "Holding your breath or pushing hard through your feet."
+    ],
+    "stop_if": "Sharp pain in the lower back or symptoms traveling down the leg.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy supine pelvic tilts lower back exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_cat_cow",
+    "name": "Cat-Cow Stretch",
+    "aliases": ["cat-camel", "quadruped lumbar flexion-extension", "angry cat"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "mobility",
+    "position": "hands_and_knees",
+    "position_label": "Hands and Knees",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Start on your hands and knees with hands beneath your shoulders and knees beneath your hips.",
+      "Slowly round your entire back upward toward the ceiling while tucking your tailbone and letting your head relax gently downward (Cat).",
+      "Then smoothly reverse the motion, allowing your belly to drop gently and lifting your chest slightly forward (Cow)."
+    ],
+    "common_mistakes": [
+      "Forcing the end range into pain instead of moving smoothly within comfort.",
+      "Bending the elbows or rocking backward onto the heels."
+    ],
+    "stop_if": "Sharp pinching in the lower back or radiating leg pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy cat cow cat camel lower back mobility proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_single_knee_to_chest",
+    "name": "Single Knee-to-Chest Stretch",
+    "aliases": ["SKTC", "unilateral knee hug", "gentle lower back stretch"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stretching",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 20,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Lie on your back with both knees bent and feet flat on the surface.",
+      "Hold behind one thigh (or lightly over the shin if your knee is comfortable) and gently draw that knee toward your chest until you feel a mild stretch in your lower back and hip.",
+      "Keep your shoulders and head relaxed on the mat while breathing slowly."
+    ],
+    "common_mistakes": [
+      "Lifting your head and shoulders off the mat to pull the knee closer.",
+      "Squeezing directly over a sore kneecap instead of holding behind the thigh."
+    ],
+    "stop_if": "Sharp front-of-hip pinching or leg pain/tingling.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy single knee to chest stretch lower back proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_double_knee_to_chest",
+    "name": "Double Knee-to-Chest Stretch",
+    "aliases": ["DKTC", "both knees hug", "lumbar flexion stretch"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stretching",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 20,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie on your back with both knees bent and feet flat.",
+      "Bring one knee up toward your chest, then the second knee, holding gently behind your thighs.",
+      "Draw both knees comfortably toward your chest to feel a soft release across the lower back, then lower one foot at a time."
+    ],
+    "common_mistakes": [
+      "Lifting or lowering both straight legs together, which strains the lower back.",
+      "Tensing the neck and lifting the head off the pillow."
+    ],
+    "stop_if": "Increased lower back pain or pain radiating into the buttocks or legs.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy double knee to chest stretch lower back proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_lumbar_trunk_rotations",
+    "name": "Lower Back Trunk Rotations",
+    "aliases": ["supine knee rolls", "windshield wipers", "lumbar rotation stretch"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "mobility",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Lie on your back with knees bent, feet resting close together, and arms relaxed out slightly to your sides.",
+      "Keeping both shoulder blades resting flat on the surface, gently roll both knees together to one side within a comfortable range.",
+      "Pause briefly, bring your knees smoothly back to center, and gently roll to the opposite side."
+    ],
+    "common_mistakes": [
+      "Forcing the knees all the way to the floor so the opposite shoulder lifts up.",
+      "Swinging the knees quickly without control."
+    ],
+    "stop_if": "Sharp twisting pain in the spine or shooting pain down the leg.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy lumbar trunk rotations supine knee rolls proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_bird_dog",
+    "name": "Bird-Dog",
+    "aliases": ["quadruped opposite arm-leg lift", "pointer dog", "core stabilization"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stability",
+    "position": "hands_and_knees",
+    "position_label": "Hands and Knees",
+    "equipment": ["none"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Start on your hands and knees with a flat, neutral back and gently brace your core.",
+      "Slowly reach your right arm straight forward and extend your left leg straight back until both are level with your body.",
+      "Keep your hips square to the floor without dipping or twisting, hold steadily, then return with control and switch sides."
+    ],
+    "common_mistakes": [
+      "Kicking the back leg too high so the lower back arches and sags.",
+      "Letting the hips rotate open toward the lifted leg."
+    ],
+    "stop_if": "Lower back pinching, knee pain on the mat, or wrist pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy bird dog core stability lower back exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_dead_bug",
+    "name": "Dead Bug",
+    "aliases": ["supine core stability", "alternating arm-leg lower", "TA activation"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stability",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Lie on your back with your arms reaching toward the ceiling and hips and knees bent to 90 degrees (shins parallel to the floor).",
+      "Gently engage your lower abdomen so your lower back stays softly pressed toward the mat.",
+      "Slowly lower your right arm overhead and straighten your left leg toward the floor only as far as your back stays flat, then return and switch sides."
+    ],
+    "common_mistakes": [
+      "Letting the lower back arch off the mat as the leg lowers.",
+      "Holding your breath instead of exhaling smoothly as you extend."
+    ],
+    "stop_if": "Lower back arching pain or hip flexor clicking with discomfort.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy dead bug exercise core stability proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_glute_bridge",
+    "name": "Glute Bridge",
+    "aliases": ["supine bridge", "hip lift", "pelvic bridge"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "strength",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie on your back with knees bent, feet flat hip-width apart, and arms relaxed by your sides.",
+      "Gently tighten your abdominals and squeeze your buttocks to lift your hips until your body forms a straight line from shoulders to knees.",
+      "Hold steadily without pushing into your neck, then lower your hips slowly back down."
+    ],
+    "common_mistakes": [
+      "Pushing the hips too high and arching the lower back instead of squeezing the glutes.",
+      "Letting the knees cave inward or flaring the feet too far away (causing hamstring cramping)."
+    ],
+    "stop_if": "Lower back pinching or sharp pain in the knees.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy glute bridge exercise lower back hip strength proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_prone_press_up",
+    "name": "Prone Press-Up (McKenzie Extension)",
+    "aliases": ["McKenzie press-up", "lumbar extension in lying", "cobra press-up", "EIL"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "mobility",
+    "position": "lying_on_stomach",
+    "position_label": "Lying on Stomach",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie face-down with your palms flat on the floor under your shoulders and your legs and buttocks completely relaxed.",
+      "Using your arm strength, slowly press your upper chest up while keeping your hips and pelvis resting heavily on the floor.",
+      "Go only as high as comfortable (elbows can stay partly bent), exhale to relax your lower back, then slowly lower down."
+    ],
+    "common_mistakes": [
+      "Lifting the hips off the floor or clenching the glutes tightly.",
+      "Pushing straight up into sharp pain instead of starting gently on elbows first."
+    ],
+    "stop_if": "Pain starts spreading further down your buttock or leg (peripheralization).",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy McKenzie prone press up lumbar extension proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_childs_pose",
+    "name": "Child's Pose",
+    "aliases": ["prayer stretch", "heel sit stretch", "rest position stretch"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stretching",
+    "position": "hands_and_knees",
+    "position_label": "Hands and Knees",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Start on your hands and knees, then slowly sit your hips backward toward your heels.",
+      "Walk your hands comfortably forward along the mat and let your forehead rest down (or on a pillow) as your lower back gently lengthens.",
+      "Take slow, deep breaths into your lower back while holding the stretch."
+    ],
+    "common_mistakes": [
+      "Forcing your hips all the way to your heels if your knees feel painful — place a rolled towel behind your knees instead.",
+      "Tensing your shoulders up around your ears."
+    ],
+    "stop_if": "Knee joint pain or worsening radiating leg pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy childs pose prayer stretch lower back proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_piriformis_stretch",
+    "name": "Piriformis Stretch (Lying Figure-4)",
+    "aliases": ["supine figure-4 stretch", "deep glute stretch", "sciatic glute stretch"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stretching",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Lie on your back with both knees bent and feet flat on the surface.",
+      "Cross the ankle of your target leg over the opposite thigh just above the knee.",
+      "Reach behind your bottom thigh and gently draw both legs toward your chest until you feel a comfortable stretch deep in the buttock."
+    ],
+    "common_mistakes": [
+      "Lifting your head and straining your neck off the mat — use a towel behind the thigh if you cannot comfortably reach.",
+      "Pressing forcefully down on the bent knee joint."
+    ],
+    "stop_if": "Sharp pain in the hip joint, knee pain, or tingling down the leg.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy supine piriformis figure 4 stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_supine_hamstring_stretch",
+    "name": "Supine Hamstring Stretch (with Towel)",
+    "aliases": ["towel hamstring stretch", "lying back-of-thigh stretch", "90-90 hamstring stretch"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stretching",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Lie on your back with one knee bent and a towel or belt looped around the middle of your other foot.",
+      "Keep your lower back relaxed on the floor as you gently lift the looped leg upward with the knee mostly straight until you feel a mild stretch along the back of your thigh.",
+      "Hold gently without bouncing, keeping your shoulders relaxed down on the mat."
+    ],
+    "common_mistakes": [
+      "Bouncing the leg or pulling aggressively until you feel pain behind the knee.",
+      "Curling your tailbone off the mat to get the leg higher."
+    ],
+    "stop_if": "Sharp electric pain, numbness, or tingling shooting into the foot.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy supine towel hamstring stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_abdominal_bracing_heel_slides",
+    "name": "Core Brace with Heel Slides",
+    "aliases": ["transverse abdominis activation", "TA heel slides", "core bracing"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "stability",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 0,
+      "frequency_per_day": 2,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Lie on your back with knees bent, feet flat, and fingertips resting lightly just inside the front of your hip bones.",
+      "Gently draw your lower belly inward and tighten your core at about 20–30% effort while keeping your breathing steady.",
+      "Maintain a completely still pelvis and lower back as you slowly slide one heel straight out along the floor, then slide it back and switch legs."
+    ],
+    "common_mistakes": [
+      "Holding your breath or sucking the stomach in tightly under the ribs.",
+      "Letting your lower back arch up or your hips rock sideways as the leg extends."
+    ],
+    "stop_if": "Lower back pinching or groin discomfort.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy transverse abdominis bracing with heel slides proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "lower_back_standing_lumbar_extension",
+    "name": "Standing Back Extension",
+    "aliases": ["McKenzie standing extension", "EIS", "hands-on-hips backbend"],
+    "body_region": "lower_back",
+    "body_region_label": "Lower Back",
+    "goal": "mobility",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 3,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand tall with your feet shoulder-width apart and place both hands firmly on the small of your lower back for support.",
+      "Keep your knees straight and gently bend backward over your hands as far as comfortable.",
+      "Pause briefly, then return smoothly upright."
+    ],
+    "common_mistakes": [
+      "Bending the knees instead of extending gently through the lower back.",
+      "Dropping the head far back and feeling dizzy."
+    ],
+    "stop_if": "Pain worsens or travels down into your buttock or leg.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy McKenzie standing lumbar extension exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_clamshells",
+    "name": "Clamshells",
+    "aliases": ["side-lying clam", "glute medius opener", "hip external rotation"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "strength",
+    "position": "lying_on_side",
+    "position_label": "Lying on Side",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your unaffected side with hips and knees bent about 45 degrees, heels lined up with your hips, and head supported.",
+      "Keep your feet together and your top hip stacked straight over your bottom hip (do not roll backward).",
+      "Slowly lift your top knee upward like opening a clamshell, pause briefly feeling the outer buttock work, then lower with control."
+    ],
+    "common_mistakes": [
+      "Rolling your pelvis backward to lift the knee higher — try doing it with your back lightly touching a wall.",
+      "Lifting too fast using momentum instead of steady glute control."
+    ],
+    "stop_if": "Pinching in the front of the hip or sharp outer hip tendon pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy clamshell exercise glute medius proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_side_lying_abduction",
+    "name": "Side-Lying Hip Abduction",
+    "aliases": ["side leg lift", "glute med raise", "side-lying straight leg raise"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "strength",
+    "position": "lying_on_side",
+    "position_label": "Lying on Side",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your unaffected side with your bottom knee bent for balance and your top leg completely straight in line with your torso.",
+      "Keep your toes pointing straight forward (not up toward the ceiling) and gently brace your core.",
+      "Lift your straight top leg up about 30–40 degrees slightly behind your midline, pause, and lower slowly."
+    ],
+    "common_mistakes": [
+      "Letting the top leg drift forward and toes turn up, which shifts work away from the glute medius.",
+      "Hitching the hip up toward the ribcage to lift higher."
+    ],
+    "stop_if": "Sharp pain on the bony outer side of the hip or lower back.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy side lying hip abduction glute medius proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_kneeling_hip_flexor_stretch",
+    "name": "Kneeling Hip Flexor Stretch",
+    "aliases": ["half-kneeling psoas stretch", "front of hip stretch", "lunge stretch"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "stretching",
+    "position": "half_kneeling",
+    "position_label": "Half-Kneeling",
+    "equipment": ["pillow_or_rolled_towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Kneel with your back knee resting on a folded towel or cushion and your front foot planted flat ahead of you (both knees near 90 degrees).",
+      "Stay tall, gently tuck your tailbone under, and squeeze the buttock on your kneeling side.",
+      "Shift your hips slightly forward until you feel a comfortable stretch across the front of your back hip."
+    ],
+    "common_mistakes": [
+      "Leaning far forward and arching the lower back instead of tucking the pelvis.",
+      "Letting the front knee collapse inward."
+    ],
+    "stop_if": "Knee pain on the kneeling leg or lower back pinching.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy half kneeling hip flexor stretch pelvic tuck proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_standing_hip_extension",
+    "name": "Standing Hip Extension",
+    "aliases": ["standing glute kickback", "back leg lift", "counter hip extension"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Stand tall facing a counter or the back of a sturdy chair, resting your hands lightly for balance.",
+      "Keeping your knee straight and torso completely upright, squeeze your buttock and slowly move your target leg straight back behind you.",
+      "Pause briefly without arching your lower back, then return your foot smoothly beside the other."
+    ],
+    "common_mistakes": [
+      "Leaning your chest forward over the counter to swing the leg higher.",
+      "Arching your lower back instead of stopping once the glute fully contracts."
+    ],
+    "stop_if": "Lower back pinching or sharp pain in the hip joint.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing hip extension counter exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_sit_to_stand",
+    "name": "Sit-to-Stand",
+    "aliases": ["chair squats", "STS", "functional chair rise"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 0,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Sit near the front edge of a sturdy chair with your feet flat, hip-width apart, and pulled slightly back under your knees.",
+      "Lean your chest slightly forward ('nose over toes') and push evenly through both heels to stand all the way up — cross arms over chest if safe, or lightly use armrests if needed.",
+      "Slowly push your hips back and lower yourself down to the chair with full control instead of plopping."
+    ],
+    "common_mistakes": [
+      "Dropping suddenly into the chair at the bottom of the movement.",
+      "Letting your knees cave inward toward each other while standing up."
+    ],
+    "stop_if": "Dizziness on standing or sharp knee joint pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy sit to stand chair exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_monster_walks",
+    "name": "Lateral Band Walks (Monster Walks)",
+    "aliases": ["crab walks", "mini-band side steps", "monster walks", "glute med walk"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["resistance_band"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 0,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Place a looped resistance band just above your knees (easier) or around your ankles (harder) and stand with feet hip-width apart.",
+      "Bend your knees slightly into a gentle quarter-squat with hips hinged slightly back and toes pointing straight ahead.",
+      "Take slow, controlled side steps in one direction keeping constant tension on the band, then step back the same number of steps."
+    ],
+    "common_mistakes": [
+      "Swaying your upper body side to side with each step instead of keeping your torso steady.",
+      "Letting your knees collapse inward or dragging your trailing foot too close."
+    ],
+    "stop_if": "Sharp knee pain or outer hip pinching.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy lateral band walks monster walks glute medius proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_single_leg_balance",
+    "name": "Single-Leg Balance",
+    "aliases": ["SLS", "single-leg stance", "one-leg stand"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "balance",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 3,
+      "hold_seconds": 20,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Stand near a kitchen counter or sturdy chair so you can touch lightly with your fingertips if needed.",
+      "Shift your weight cleanly onto one foot, keeping the standing knee very slightly soft (not locked backward).",
+      "Lift the other foot slightly off the floor and hold your hips level while looking at a steady spot ahead."
+    ],
+    "common_mistakes": [
+      "Letting the opposite hip drop downward instead of keeping the pelvis level.",
+      "Gripping the support surface tightly instead of letting your hip and ankle adjust lightly."
+    ],
+    "stop_if": "Dizziness, feeling unsafe, or sharp joint pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy single leg balance exercise hip stability proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_seated_figure_4_stretch",
+    "name": "Seated Figure-4 Hip Stretch",
+    "aliases": ["chair piriformis stretch", "seated glute stretch", "ankle-on-knee stretch"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "stretching",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Sit tall near the front of a sturdy chair with both feet flat on the floor.",
+      "Cross one ankle gently over your opposite knee so your legs make a '4' shape.",
+      "Keep your back straight and hinge slightly forward from your hips until you feel a comfortable stretch in the buttock of the crossed leg."
+    ],
+    "common_mistakes": [
+      "Slouching and rounding your upper back forward instead of hinging tall from the hips.",
+      "Pushing aggressively downward on the bent knee."
+    ],
+    "stop_if": "Sharp pain in the groin/front of hip, or knee discomfort (avoid after recent hip replacement unless cleared).",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated figure 4 piriformis hip stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_standing_marching",
+    "name": "Standing Hip Marching",
+    "aliases": ["standing march", "counter hip flexion march", "high knees march"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "mobility",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "alternating",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 16,
+      "hold_seconds": 1,
+      "frequency_per_day": 2,
+      "side_label": "Alternating sides"
+    },
+    "instructions": [
+      "Stand tall beside a kitchen counter or sturdy chair with one hand resting lightly for balance.",
+      "Slowly lift one knee straight up toward hip height without leaning your torso backward.",
+      "Pause briefly at the top, place your foot smoothly back down, and lift the opposite knee."
+    ],
+    "common_mistakes": [
+      "Leaning backward or hiking the hip sideways to lift the knee higher.",
+      "Marching too fast and slamming the foot back onto the floor."
+    ],
+    "stop_if": "Groin pinching, sharp hip pain, or loss of balance.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing hip marching exercise balance mobility proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_standing_abduction",
+    "name": "Standing Hip Abduction",
+    "aliases": ["standing side leg lift", "counter side leg raise"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Stand tall holding lightly onto a sturdy chair back or kitchen counter.",
+      "Keep your posture upright and toes pointing straight forward as you slowly lift one straight leg out to the side.",
+      "Pause briefly at a comfortable height (about 30 degrees), then lower slowly back to the start."
+    ],
+    "common_mistakes": [
+      "Leaning your upper body away toward the opposite side as the leg lifts.",
+      "Turning your toes outward instead of keeping your foot pointing straight ahead."
+    ],
+    "stop_if": "Sharp pain in either the moving hip or the standing hip.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing hip abduction side leg raise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_heel_drop_pelvic_hikes",
+    "name": "Standing Pelvic Drop (Hip Hike)",
+    "aliases": ["Trendelenburg exercise", "glute medius hip hitch", "step hip hike"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "stability",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["step_or_stair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Stand sideways on the bottom step of a stair (holding the rail) with your affected leg on the step and your other leg hanging freely over the edge.",
+      "Keep both knees straight as you slowly allow the free side of your pelvis to drop slightly downward.",
+      "Using the outer hip muscle of your standing leg, lift your free hip smoothly back up level (and slightly above level), then repeat."
+    ],
+    "common_mistakes": [
+      "Bending the standing knee instead of moving strictly from the pelvis.",
+      "Leaning your shoulders sideways to pull the free leg upward."
+    ],
+    "stop_if": "Sharp pain on the outer hip, knee pain, or feeling unsteady on the step.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy hip hike pelvic drop glute medius step exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hip_supine_hip_flexor_thomas_stretch",
+    "name": "Lying Hip Flexor Stretch (Bed Edge)",
+    "aliases": ["modified Thomas stretch", "bed-edge hip stretch", "gentle psoas stretch"],
+    "body_region": "hip",
+    "body_region_label": "Hip",
+    "goal": "stretching",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Sit on the edge of a firm bed, hug your non-stretched knee toward your chest, and carefully lie back so your buttocks rest right at the edge.",
+      "Let your stretched leg hang gently down over the edge of the bed until you feel a mild stretch along the front of that hip and thigh.",
+      "Keep your lower back flat against the mattress by gently holding the opposite knee."
+    ],
+    "common_mistakes": [
+      "Letting your lower back arch off the bed because the hugged knee drifted away.",
+      "Forcing the hanging leg down instead of letting gravity gently stretch it."
+    ],
+    "stop_if": "Lower back pinching or sharp pain in the front of the hip.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy modified Thomas hip flexor stretch bed edge proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_quad_sets",
+    "name": "Quad Sets (Static Quads)",
+    "aliases": ["SQE", "static quadriceps", "knee press-down", "isometric quad"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 3,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your back or sit propped up with your affected leg straight out and a small rolled towel tucked under your knee.",
+      "Tighten the muscle on the front of your thigh and gently press the back of your knee down into the towel so your kneecap draws slightly upward.",
+      "Hold the firm contraction while breathing normally, then fully relax."
+    ],
+    "common_mistakes": [
+      "Holding your breath or tensing your buttocks instead of focusing on the front of the thigh.",
+      "Allowing the knee to stay bent instead of pressing it smoothly straight."
+    ],
+    "stop_if": "Sharp pain deep inside the knee joint or behind the kneecap.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy quad sets static quadriceps exercise towel proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_straight_leg_raise",
+    "name": "Straight Leg Raise",
+    "aliases": ["SLR", "quad raise", "supine leg lift"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your back with your unaffected knee bent (foot flat) and your affected leg completely straight.",
+      "First tighten the front of your thigh to lock your knee straight, then slowly lift the straight leg up to the height of your opposite bent knee.",
+      "Hold steadily at the top, then lower slowly back down with control."
+    ],
+    "common_mistakes": [
+      "Bending the knee slightly while lifting (quad lag) — keep the thigh tight and knee locked straight.",
+      "Arching your lower back off the bed or lifting the leg way past the opposite knee."
+    ],
+    "stop_if": "Sharp pain in the knee joint, groin, or lower back.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy straight leg raise SLR knee exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_heel_slides",
+    "name": "Heel Slides",
+    "aliases": ["knee flexion slide", "bed knee bend", "AROM knee flexion"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "mobility",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 3,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your back with both legs straight (wear a sock or place a smooth towel/plastic bag under your heel so it glides easily).",
+      "Slowly slide the heel of your affected leg toward your buttock, bending your knee as far as comfortable (you may gently assist with a towel looped around your ankle if instructed).",
+      "Hold briefly at a mild stretch, then slowly slide your heel back until the knee is completely straight."
+    ],
+    "common_mistakes": [
+      "Lifting your foot off the bed instead of sliding the heel smoothly along the surface.",
+      "Letting your hip roll outward as you bend the knee."
+    ],
+    "stop_if": "Sharp catching pain or sudden swelling increase in the knee.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy heel slides knee flexion range of motion proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_short_arc_quads",
+    "name": "Short Arc Quads",
+    "aliases": ["SAQ", "inner range quads", "IRQ", "bolster knee extension"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["pillow_or_rolled_towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your back with a large rolled bath towel, foam roller, or firm pillow placed directly beneath your affected knee so it rests slightly bent.",
+      "Keeping the back of your knee pressed onto the roll, tighten your front thigh and lift your heel until your knee is completely straight.",
+      "Hold steadily at full straightening, then lower your heel slowly back down."
+    ],
+    "common_mistakes": [
+      "Lifting the thigh up off the towel roll instead of keeping the knee anchored on it.",
+      "Stopping short of full knee straightening."
+    ],
+    "stop_if": "Sharp pain underneath the kneecap.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy short arc quads SAQ inner range quads proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_terminal_knee_extension",
+    "name": "Terminal Knee Extension (TKE)",
+    "aliases": ["TKE", "band knee straightening", "standing quad lock-out"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["resistance_band"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 15,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Loop a resistance band around a sturdy anchor at knee height and step your affected leg inside so the band rests behind your knee.",
+      "Step back slightly to create gentle tension, with your heel on the floor and knee slightly bent (about 30 degrees).",
+      "Tighten your thigh muscle to pull your knee straight back against the band, pause briefly, then bend slowly forward with control."
+    ],
+    "common_mistakes": [
+      "Snapping the knee aggressively into hyperextension instead of controlled straightening.",
+      "Leaning your upper body backward as you straighten the knee."
+    ],
+    "stop_if": "Sharp pain behind or in front of the knee joint.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy terminal knee extension TKE resistance band proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_mini_squats",
+    "name": "Mini Squats",
+    "aliases": ["quarter squats", "counter squats", "shallow squats"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand with feet shoulder-width apart facing a kitchen counter or sturdy chair back, resting your hands lightly for balance.",
+      "Push your hips slightly backward and bend your knees smoothly about 30–45 degrees, keeping your knees aligned over your middle toes.",
+      "Keep your heels flat on the floor, pause briefly, then press up smoothly to standing."
+    ],
+    "common_mistakes": [
+      "Letting your knees cave inward toward each other as you bend.",
+      "Shifting weight onto your toes so your heels lift off the floor."
+    ],
+    "stop_if": "Sharp pain in the front of the knee or feeling of the knee giving way.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy mini squats knee rehab exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_wall_sits",
+    "name": "Wall Sit (Wall Slide Hold)",
+    "aliases": ["wall squat hold", "isometric wall slide", "static squat"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 3,
+      "hold_seconds": 20,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand with your back resting flat against a smooth wall and feet hip-width apart about 1–2 feet away from the wall.",
+      "Slowly slide your back down the wall until your knees are bent comfortably (start shallow around 45 degrees; never deeper than 90 degrees).",
+      "Keep your knees lined up over your ankles and hold steadily while breathing normally, then press through your heels to slide back up."
+    ],
+    "common_mistakes": [
+      "Placing feet too close to the wall so knees jut far over the toes.",
+      "Sliding down too deep too soon and irritating the kneecap."
+    ],
+    "stop_if": "Sharp pain directly under or around the kneecap.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy wall sit isometric quad knee rehab proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_step_ups",
+    "name": "Forward Step-Ups",
+    "aliases": ["stair step-ups", "front step-up", "functional step exercise"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["step_or_stair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 0,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Stand facing the bottom step of a staircase (hold the handrail lightly if needed) and place your entire affected foot firmly on the step.",
+      "Lean slightly forward over the step and push smoothly through your affected leg to lift your body upright onto the step.",
+      "Keep your knee tracking straight over your second toe as you step slowly back down with your trailing foot."
+    ],
+    "common_mistakes": [
+      "Pushing off hard from the back toes instead of making the top leg do the lifting.",
+      "Letting the standing knee wobble inward while stepping up."
+    ],
+    "stop_if": "Sharp knee pain or instability.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy forward step ups knee strengthening proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_seated_knee_extension",
+    "name": "Seated Knee Extension",
+    "aliases": ["long arc quads", "LAQ", "chair leg straightening"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 3,
+      "frequency_per_day": 2,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Sit upright in a sturdy chair with your back supported and feet flat on the floor.",
+      "Slowly straighten your affected knee until your leg is completely straight out in front of you, tightening the front of your thigh.",
+      "Pause briefly at the top, then lower your foot slowly back down to the floor."
+    ],
+    "common_mistakes": [
+      "Swinging the leg up quickly with momentum instead of lifting smoothly.",
+      "Slouching backward in the chair as you straighten the knee."
+    ],
+    "stop_if": "Sharp pain behind the kneecap or clicking accompanied by pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy seated knee extension long arc quads LAQ proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_prone_hamstring_curls",
+    "name": "Prone Hamstring Curls",
+    "aliases": ["lying knee bend", "prone knee flexion", "hamstring curl"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "lying_on_stomach",
+    "position_label": "Lying on Stomach",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie flat on your stomach with both legs straight and your head resting comfortably on your folded hands.",
+      "Keep the front of your hips pressed gently into the mat as you slowly bend your affected knee, bringing your heel toward your buttock.",
+      "Pause briefly near 90 degrees (or as far as comfortable), then slowly lower your foot back down."
+    ],
+    "common_mistakes": [
+      "Lifting your hips off the bed and arching your lower back as you curl your heel.",
+      "Dropping the lower leg down quickly instead of controlling the return."
+    ],
+    "stop_if": "Sharp pain in the front of the knee, hamstring cramp that persists, or lower back pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy prone hamstring curls lying knee flexion proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_standing_calf_raises",
+    "name": "Double-Leg Calf Raises",
+    "aliases": ["heel raises", "toe raises", "standing heel lifts"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand tall facing a counter or sturdy chair back, placing your fingertips lightly for balance.",
+      "Keep your knees straight (not hyperextended) and slowly rise up onto the balls of both feet as high as comfortable.",
+      "Pause briefly at the top, then lower your heels slowly back down to the floor."
+    ],
+    "common_mistakes": [
+      "Rolling weight outward onto the little toes instead of pressing evenly through the big-toe ball.",
+      "Bouncing quickly up and down instead of using slow control."
+    ],
+    "stop_if": "Sharp Achilles tendon, calf, or knee pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing double leg calf heel raises proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_passive_knee_extension_hang",
+    "name": "Heel Prop Knee Straightening",
+    "aliases": ["heel prop", "passive knee extension stretch", "towel-under-ankle hang"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "stretching",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["pillow_or_rolled_towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 60,
+      "frequency_per_day": 3,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Lie on your back or sit propped up with a firm rolled towel placed underneath your affected ankle/heel so the back of your knee is unsupported.",
+      "Completely relax your thigh and calf muscles, allowing gravity to gently settle the knee straight downward.",
+      "Breathe calmly during the hold; you should feel a mild stretch behind the knee."
+    ],
+    "common_mistakes": [
+      "Placing the towel directly under the knee instead of under the heel/ankle.",
+      "Tensing the leg muscles and fighting gravity instead of relaxing."
+    ],
+    "stop_if": "Sharp pinching in the front of the knee or numbness in the foot.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy heel prop passive knee extension stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_standing_hamstring_curl",
+    "name": "Standing Hamstring Curls",
+    "aliases": ["counter knee bends", "standing heel-to-butt curl"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "strength",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Stand tall behind a sturdy chair or kitchen counter with both hands resting lightly for support.",
+      "Keep your thighs aligned next to each other as you slowly bend your affected knee, lifting your heel toward your buttock.",
+      "Pause briefly near 90 degrees, then lower your foot slowly back to the floor."
+    ],
+    "common_mistakes": [
+      "Swinging the thigh forward as you bend the knee — keep both knees lined up side by side.",
+      "Leaning forward over the counter."
+    ],
+    "stop_if": "Sharp knee pain or painful hamstring cramping.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing hamstring curl knee exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "knee_step_downs",
+    "name": "Controlled Step-Downs",
+    "aliases": ["eccentric step-down", "anterior step-down", "single-leg stair lower"],
+    "body_region": "knee",
+    "body_region_label": "Knee",
+    "goal": "stability",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["step_or_stair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 8,
+      "hold_seconds": 0,
+      "frequency_per_day": 1,
+      "side_label": "Affected leg"
+    },
+    "instructions": [
+      "Stand on the edge of a low step (4–6 inches) with your affected leg planted firmly and your other foot hovering just off the front edge.",
+      "Slowly bend your standing knee and hinge slightly at the hip to lightly tap your opposite heel to the floor — keep your hips level and knee tracking over your middle toes.",
+      "Press smoothly back up to straight using your standing leg without pushing off the floor with the free foot."
+    ],
+    "common_mistakes": [
+      "Letting the standing knee collapse inward toward the midline.",
+      "Dropping down rapidly onto the lower heel instead of a light, controlled tap."
+    ],
+    "stop_if": "Sharp kneecap pain or a feeling of the knee buckling.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy eccentric anterior step down knee control proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_pumps",
+    "name": "Ankle Pumps",
+    "aliases": ["foot pumps", "dorsiflexion-plantarflexion AROM", "circulation pumps"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "mobility",
+    "position": "lying_on_back",
+    "position_label": "Lying on Back",
+    "equipment": ["none"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 15,
+      "hold_seconds": 2,
+      "frequency_per_day": 3,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Lie on your back or sit with your legs supported straight out (optionally elevated slightly on a pillow).",
+      "Slowly pull your toes and feet upward toward your shins as far as comfortable, holding briefly.",
+      "Then smoothly point your toes away from you like pressing a gas pedal, and repeat rhythmically."
+    ],
+    "common_mistakes": [
+      "Only wiggling the toes instead of moving the entire ankle joint.",
+      "Pumping too fast instead of moving smoothly through the full comfortable range."
+    ],
+    "stop_if": "Sharp ankle joint pain or new calf swelling/tenderness.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy ankle pumps range of motion exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_alphabet",
+    "name": "Ankle Alphabet",
+    "aliases": ["foot ABCs", "ankle ROM letters", "multi-plane ankle mobility"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 2,
+      "hold_seconds": 0,
+      "frequency_per_day": 2,
+      "side_label": "Affected foot"
+    },
+    "instructions": [
+      "Sit comfortably on a chair or bed edge with your affected foot hanging freely off the floor.",
+      "Using your big toe as a pen, slowly trace capital letters A through Z in the air.",
+      "Keep your knee and shin mostly still so the motion comes smoothly from your ankle."
+    ],
+    "common_mistakes": [
+      "Swinging the whole lower leg from the knee instead of isolating the ankle.",
+      "Forcing letters into sharp pain right after an acute sprain — keep letters small at first."
+    ],
+    "stop_if": "Sharp catching pain or worsening ankle swelling.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy ankle alphabet ABC mobility exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_towel_scrunches",
+    "name": "Towel Scrunches (Toe Curls)",
+    "aliases": ["toe curls", "towel curls", "intrinsic foot strengthening"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["chair", "towel"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Affected foot"
+    },
+    "instructions": [
+      "Sit tall in a chair with a small bath towel laid flat on a smooth floor under your bare foot.",
+      "Keep your heel anchored on the floor and use your toes to scrunch and pull the towel toward you.",
+      "Relax your toes, then repeat until the towel is gathered under your arch, spread it back out, and repeat."
+    ],
+    "common_mistakes": [
+      "Lifting the heel off the floor to drag the towel.",
+      "Pressing so hard that the arch cramps immediately — start gently."
+    ],
+    "stop_if": "Sharp pain in the sole of the foot or persistent arch cramping.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy towel scrunches toe curls foot strengthening proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_band_dorsiflexion",
+    "name": "Band Ankle Pull-Up (Dorsiflexion)",
+    "aliases": ["theraband dorsiflexion", "banded ankle pull back", "shin strengthening"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["resistance_band"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected foot"
+    },
+    "instructions": [
+      "Sit with your affected leg straight out in front of you and anchor a resistance band to a sturdy table leg ahead of your foot, looping the other end around the top of your forefoot.",
+      "Keeping your knee straight and leg still, slowly pull your foot and toes straight back toward your shin against the band.",
+      "Pause briefly at the top, then return slowly with control."
+    ],
+    "common_mistakes": [
+      "Bending the knee or pulling back with the hip instead of isolating the ankle.",
+      "Letting the band snap the foot forward quickly."
+    ],
+    "stop_if": "Sharp pinching at the front of the ankle joint.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy resistance band ankle dorsiflexion exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_band_plantarflexion",
+    "name": "Band Ankle Gas Pedal (Plantarflexion)",
+    "aliases": ["theraband plantarflexion", "banded ankle push down"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["resistance_band"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected foot"
+    },
+    "instructions": [
+      "Sit with your leg straight out, loop a resistance band securely around the ball of your foot, and hold both ends firmly in your hands.",
+      "Slowly point your foot and toes downward against the band, like pressing a gas pedal.",
+      "Pause briefly at the bottom, then slowly control your foot back up toward your shin."
+    ],
+    "common_mistakes": [
+      "Looping the band too close to the toes so it slips off — keep it squarely over the ball of the foot.",
+      "Bending the knee to create movement instead of moving at the ankle."
+    ],
+    "stop_if": "Sharp pain in the Achilles tendon or back of the ankle.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy resistance band ankle plantarflexion exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_band_inversion_eversion",
+    "name": "Band Ankle In-and-Out (Inversion & Eversion)",
+    "aliases": ["4-way ankle band", "peroneal and tibialis posterior strengthening", "banded ankle turns"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["resistance_band"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 1,
+      "side_label": "Affected foot"
+    },
+    "instructions": [
+      "Sit with your leg straight and a resistance band looped around the middle of your forefoot, anchored gently to the outside (for turning inward) and then to the inside (for turning outward).",
+      "Keep your knee and shin steady pointing straight up as you slowly turn the sole of your foot inward against the band for one set, then repeat turning outward against opposite tension.",
+      "Control the return smoothly on every repetition."
+    ],
+    "common_mistakes": [
+      "Rolling your entire leg and knee from the hip instead of isolating the ankle and foot.",
+      "Rushing the return phase where tendon control is built."
+    ],
+    "stop_if": "Sharp pain along the outer or inner ankle ligaments.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy resistance band ankle inversion eversion proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_gastrocnemius_calf_stretch",
+    "name": "Standing Straight-Knee Calf Stretch",
+    "aliases": ["gastrocnemius stretch", "wall calf stretch", "runner's stretch"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "stretching",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Stand facing a wall with hands resting at chest height, placing the leg to be stretched straight behind you and the other foot stepped forward.",
+      "Make sure your back toes point straight ahead (not turned outward) and keep your back heel pressed firmly on the floor.",
+      "Gently bend your front knee and lean your hips forward until you feel a steady stretch in the upper calf of your straight back leg."
+    ],
+    "common_mistakes": [
+      "Letting the back heel lift off the floor.",
+      "Turning the back foot outward, which collapses the arch instead of stretching the calf cleanly."
+    ],
+    "stop_if": "Sharp pain in the Achilles tendon or front of the ankle.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing wall gastrocnemius calf stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_soleus_stretch",
+    "name": "Bent-Knee Calf Stretch (Soleus)",
+    "aliases": ["soleus stretch", "lower calf stretch", "Achilles stretch"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "stretching",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Each side"
+    },
+    "instructions": [
+      "Stand facing a wall in a shorter staggered stance than the straight-knee calf stretch, hands resting lightly on the wall.",
+      "Keep your back foot pointing straight ahead and your back heel glued flat to the floor.",
+      "Gently bend both knees (especially the back knee) slightly downward until you feel a gentle stretch lower down near your Achilles and lower calf."
+    ],
+    "common_mistakes": [
+      "Allowing the back heel to pop up off the ground.",
+      "Bouncing into the stretch instead of holding steadily."
+    ],
+    "stop_if": "Sharp pinching in the front of the ankle or sharp Achilles pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy standing bent knee soleus calf stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_single_leg_balance_floor",
+    "name": "Single-Leg Ankle Balance",
+    "aliases": ["ankle proprioception", "one-foot balance", "post-sprain balance"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "balance",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["chair"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Affected foot"
+    },
+    "instructions": [
+      "Stand barefoot or in flat shoes next to a counter or chair for light safety touch if needed.",
+      "Stand on your affected foot with the knee slightly soft and your weight balanced evenly across your heel, big-toe ball, and little-toe ball.",
+      "Lift your other foot slightly off the ground and hold steady, letting the small muscles around your ankle make gentle micro-adjustments."
+    ],
+    "common_mistakes": [
+      "Clawing the toes tightly into the floor instead of spreading the foot calmly.",
+      "Locking the standing knee stiffly backward."
+    ],
+    "stop_if": "Ankle pain, giving-way sensation, or feeling unsafe.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy single leg ankle balance proprioception exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "ankle_tandem_walk",
+    "name": "Heel-to-Toe Tandem Walk",
+    "aliases": ["tightrope walk", "tandem gait", "line walking balance"],
+    "body_region": "ankle_foot",
+    "body_region_label": "Ankle & Foot",
+    "goal": "balance",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["wall"],
+    "side_type": "bilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 0,
+      "frequency_per_day": 1,
+      "side_label": "Both sides"
+    },
+    "instructions": [
+      "Stand alongside a kitchen counter or hallway wall so you can lightly brush a hand against it if needed.",
+      "Step one foot directly in front of the other so the heel of your front foot lightly touches (or lines up just ahead of) the toes of your back foot.",
+      "Keep your eyes looking ahead rather than straight down at your feet, and take 10 slow, controlled steps forward."
+    ],
+    "common_mistakes": [
+      "Staring straight down at your toes, which makes balance harder.",
+      "Rushing through the steps instead of pausing briefly to steady yourself on each step."
+    ],
+    "stop_if": "Dizziness, unsteadiness, or ankle pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy heel to toe tandem walk balance exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "wrist_flexor_stretch",
+    "name": "Wrist Flexor Stretch",
+    "aliases": ["palm-forward forearm stretch", "golfer's elbow stretch", "inner forearm stretch"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "stretching",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Extend your affected arm straight out in front of you at chest height with your palm facing forward and fingers pointing down toward the floor.",
+      "Use your opposite hand to gently pull your fingers and palm back toward your body until you feel a mild stretch along the underside of your forearm.",
+      "Keep your shoulder relaxed down and elbow comfortably straight."
+    ],
+    "common_mistakes": [
+      "Pulling too hard on just the fingertips instead of supporting across the palm and fingers.",
+      "Shrugging your shoulder up toward your ear while stretching."
+    ],
+    "stop_if": "Tingling or numbness in the fingers, or sharp elbow pain.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy wrist flexor forearm stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "wrist_extensor_stretch",
+    "name": "Wrist Extensor Stretch",
+    "aliases": ["palm-down forearm stretch", "tennis elbow stretch", "outer forearm stretch"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "stretching",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 1,
+      "reps": 3,
+      "hold_seconds": 30,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Extend your affected arm straight out in front of you with your palm facing down and fingers relaxed.",
+      "Use your opposite hand over the back of your hand to gently bend your wrist downward until you feel a mild stretch along the top/outer side of your forearm.",
+      "Hold gently without forcing, breathing calmly."
+    ],
+    "common_mistakes": [
+      "Clenching your fist tightly and yanking the wrist hard into pain.",
+      "Bending the elbow so the forearm muscles never lengthen."
+    ],
+    "stop_if": "Sharp pain on the outer bony bump of the elbow or numbness in the hand.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy wrist extensor tennis elbow stretch proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "wrist_eccentric_extension",
+    "name": "Slow Wrist Lowering (Eccentric Wrist Extension)",
+    "aliases": ["eccentric wrist curls", "tennis elbow lowering", "lateral epicondylitis rehab", "Tyler Twist alternative"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["table", "light_dumbbell_or_water_bottle"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 3,
+      "reps": 10,
+      "hold_seconds": 0,
+      "frequency_per_day": 1,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Sit beside a table with your affected forearm resting flat palm-down and your wrist and hand hanging just over the edge, holding a light weight (0.5–1 kg or a small water bottle).",
+      "Use your opposite healthy hand to gently help lift the weighted wrist upward so your affected muscles don't strain on the way up.",
+      "Let go with your healthy hand and slowly lower the weight down over a smooth 3–4 second count, then assist it back up again."
+    ],
+    "common_mistakes": [
+      "Using a weight that is too heavy and causes sharp elbow pain.",
+      "Lowering the wrist quickly instead of taking a full 3–4 seconds on the way down."
+    ],
+    "stop_if": "Pain rises above mild discomfort (3/10) or stays noticeably worse the next morning.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy eccentric wrist extension tennis elbow exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "forearm_pronation_supination",
+    "name": "Forearm Palm-Up / Palm-Down Turns",
+    "aliases": ["pronation-supination", "hammer turns", "forearm rotation"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 12,
+      "hold_seconds": 2,
+      "frequency_per_day": 2,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Sit upright with your affected elbow tucked comfortably against your side and bent to 90 degrees (or forearm resting on your thigh).",
+      "Slowly rotate your forearm so your palm faces straight up toward the ceiling, pause briefly.",
+      "Then smoothly rotate the other way until your palm faces straight down toward the floor."
+    ],
+    "common_mistakes": [
+      "Twisting your shoulder or leaning your torso sideways to fake more palm-up turn.",
+      "Bending or cocking the wrist instead of keeping it neutral."
+    ],
+    "stop_if": "Sharp catching pain inside the elbow or wrist.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy forearm pronation supination elbow rehab proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hand_tendon_glides",
+    "name": "Hand Tendon Glides",
+    "aliases": ["finger tendon gliding", "5-position hand exercise", "carpal tunnel tendon glides"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 3,
+      "frequency_per_day": 2,
+      "side_label": "Affected hand"
+    },
+    "instructions": [
+      "Hold your hand up with wrist straight and fingers extended completely straight together (Position 1: Straight).",
+      "Move smoothly through each shape, pausing briefly in each: bend only the middle and tip joints into a hook (Position 2: Hook), straighten fingers and bend only the big knuckles to 90 degrees like a tabletop (Position 3: Tabletop), curl fingertips to the middle of your palm (Position 4: Straight Fist), and gently close into a full fist (Position 5: Full Fist).",
+      "Open smoothly back to straight fingers and repeat."
+    ],
+    "common_mistakes": [
+      "Bending the wrist forward or backward while moving the fingers.",
+      "Squeezing hard into the fist instead of gliding gently through each position."
+    ],
+    "stop_if": "Triggering/locking pain, sharp finger pain, or worsening numbness.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy hand tendon glides 5 positions carpal tunnel proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hand_grip_squeeze",
+    "name": "Soft Ball Grip Squeeze",
+    "aliases": ["stress ball squeeze", "putty squeeze", "grip strengthening"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "strength",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["soft_ball"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "frequency_per_day": 2,
+      "side_label": "Affected hand"
+    },
+    "instructions": [
+      "Sit with your forearm supported comfortably on a table or your lap, holding a soft foam ball or rolled-up sock.",
+      "Keep your wrist straight (neutral) as you gently squeeze the ball evenly with all fingers and thumb.",
+      "Hold steadily without straining, then open your fingers smoothly to relax completely between reps."
+    ],
+    "common_mistakes": [
+      "Using a very hard gripper that flares up elbow or finger joint pain.",
+      "Allowing the wrist to bend downward while squeezing."
+    ],
+    "stop_if": "Sharp pain in the finger joints, wrist, or outer elbow.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy soft ball grip squeeze hand strengthening proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "hand_finger_opposition",
+    "name": "Thumb-to-Finger Taps (Finger Opposition)",
+    "aliases": ["thumb opposition", "pinch taps", "fine motor finger exercise"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "mobility",
+    "position": "sitting",
+    "position_label": "Sitting",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 1,
+      "frequency_per_day": 2,
+      "side_label": "Affected hand"
+    },
+    "instructions": [
+      "Rest your forearm comfortably with your palm facing you and fingers gently open.",
+      "Touch the tip of your thumb cleanly to the tip of your index finger to form an 'O' shape, then open slightly.",
+      "Continue touching your thumb to your middle finger, ring finger, and little finger in sequence, then reverse back."
+    ],
+    "common_mistakes": [
+      "Pinching flatly instead of making a rounded 'O' shape with both joints slightly bent.",
+      "Rushing through the taps without opening the hand between touches."
+    ],
+    "stop_if": "Sharp pain at the base of the thumb.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy thumb to finger opposition taps hand exercise proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  },
+  {
+    "id": "arm_median_nerve_glide",
+    "name": "Gentle Median Nerve Glide",
+    "aliases": ["carpal tunnel nerve glide", "median nerve flossing", "wrist nerve slider"],
+    "body_region": "elbow_wrist_hand",
+    "body_region_label": "Elbow, Wrist & Hand",
+    "goal": "nerve_glide",
+    "position": "standing",
+    "position_label": "Standing",
+    "equipment": ["none"],
+    "side_type": "unilateral",
+    "default_prescription": {
+      "sets": 2,
+      "reps": 8,
+      "hold_seconds": 0,
+      "frequency_per_day": 1,
+      "side_label": "Affected arm"
+    },
+    "instructions": [
+      "Stand or sit tall and raise your affected arm gently out to the side (below shoulder height) with your elbow bent and palm facing up like holding a tray.",
+      "Smoothly straighten your elbow and extend your wrist back while tilting your head gently TOWARD your moving hand (this slides the nerve without stretching it hard).",
+      "Then gently bend your elbow and wrist back in as you bring your head back upright — keep the movement slow, rhythmic, and completely symptom-free."
+    ],
+    "common_mistakes": [
+      "Tilting your head AWAY from the outstretched arm right away, which aggressively tensions the nerve.",
+      "Holding the end position like a muscle stretch — nerve glides should be gentle, continuous motion."
+    ],
+    "stop_if": "Tingling, numbness, zinging, or aching increases in the arm or fingers.",
+    "video_url": null,
+    "thumbnail_url": null,
+    "video_search_query": "physiotherapy median nerve glide slider carpal tunnel proper form",
+    "media_source": "pending_recording_or_embed",
+    "source": "global_catalog"
+  }
+]

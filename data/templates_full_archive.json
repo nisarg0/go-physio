@@ -1,0 +1,359 @@
+[
+  {
+    "id": "template_lower_back_gentle_mobility",
+    "name": "Lower Back Pain — Gentle Mobility Starter",
+    "primary_body_region": "lower_back",
+    "primary_body_region_label": "Lower Back",
+    "description": "Low-load starter routine to ease mechanical lower back stiffness and gently wake up core and glute support.",
+    "estimated_duration_minutes": 12,
+    "clinical_note": "Keep movements smooth and pain-free. Grouped floor-first (lying on back, then hands and knees) to minimize transitions.",
+    "exercises": [
+      {
+        "exercise_id": "lower_back_pelvic_tilts",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "lower_back_single_knee_to_chest",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "lower_back_lumbar_trunk_rotations",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "lower_back_glute_bridge",
+        "order": 4,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 10,
+          "hold_seconds": 3
+        }
+      },
+      {
+        "exercise_id": "lower_back_cat_cow",
+        "order": 5,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "lower_back_childs_pose",
+        "order": 6,
+        "prescription_override": null
+      }
+    ]
+  },
+  {
+    "id": "template_knee_rehab_phase_1",
+    "name": "Knee Rehab — Post-Op / Osteoarthritis Phase 1",
+    "primary_body_region": "knee",
+    "primary_body_region_label": "Knee",
+    "description": "All-lying foundational knee routine focusing on swelling reduction, full extension, gentle bending, and early quadriceps activation.",
+    "estimated_duration_minutes": 12,
+    "clinical_note": "Can be performed entirely on a firm bed or mat. Adjust affected side before sharing.",
+    "exercises": [
+      {
+        "exercise_id": "ankle_pumps",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "knee_quad_sets",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "knee_passive_knee_extension_hang",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "knee_heel_slides",
+        "order": 4,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "knee_short_arc_quads",
+        "order": 5,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "knee_straight_leg_raise",
+        "order": 6,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 10,
+          "hold_seconds": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "template_frozen_shoulder_early_mobility",
+    "name": "Frozen Shoulder — Early Mobility",
+    "primary_body_region": "shoulder",
+    "primary_body_region_label": "Shoulder",
+    "description": "Gentle passive and active-assisted mobility sequence to preserve and gradually restore shoulder range without aggravating the joint.",
+    "estimated_duration_minutes": 12,
+    "clinical_note": "Aim for a mild, tolerable stretch rather than sharp pain. Warmth before stretching can help.",
+    "exercises": [
+      {
+        "exercise_id": "shoulder_pendulum_swings",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_table_slides",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_scapular_squeezes",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_wall_slides",
+        "order": 4,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_wand_flexion",
+        "order": 5,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_wand_external_rotation",
+        "order": 6,
+        "prescription_override": null
+      }
+    ]
+  },
+  {
+    "id": "template_neck_desk_posture_relief",
+    "name": "Neck & Desk Posture Relief",
+    "primary_body_region": "neck",
+    "primary_body_region_label": "Neck",
+    "description": "Quick chair-and-doorway routine to relieve forward-head tension, open tight chest muscles, and mobilize a stiff upper back.",
+    "estimated_duration_minutes": 10,
+    "clinical_note": "Ideal to split into two short breaks during a workday.",
+    "exercises": [
+      {
+        "exercise_id": "neck_chin_tucks",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "neck_upper_trapezius_stretch",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "neck_levator_scapulae_stretch",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "upper_back_seated_thoracic_extension",
+        "order": 4,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_scapular_squeezes",
+        "order": 5,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "shoulder_doorway_pec_stretch",
+        "order": 6,
+        "prescription_override": null
+      }
+    ]
+  },
+  {
+    "id": "template_ankle_sprain_recovery_starter",
+    "name": "Ankle Sprain — Recovery Starter",
+    "primary_body_region": "ankle_foot",
+    "primary_body_region_label": "Ankle & Foot",
+    "description": "Progressive starter sequence restoring ankle mobility, intrinsic foot control, shin strength, calf flexibility, and early single-leg balance.",
+    "estimated_duration_minutes": 12,
+    "clinical_note": "Include standing balance only once weight-bearing is comfortable without limping.",
+    "exercises": [
+      {
+        "exercise_id": "ankle_pumps",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "ankle_alphabet",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "ankle_towel_scrunches",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "ankle_band_dorsiflexion",
+        "order": 4,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "ankle_gastrocnemius_calf_stretch",
+        "order": 5,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "ankle_single_leg_balance_floor",
+        "order": 6,
+        "prescription_override": {
+          "sets": 3,
+          "reps": 3,
+          "hold_seconds": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "template_hip_strengthening_stability",
+    "name": "Hip Strengthening & Stability",
+    "primary_body_region": "hip",
+    "primary_body_region_label": "Hip",
+    "description": "Targeted glute medius, glute maximus, and functional lower-limb strength program for hip pain, knee alignment, and pelvic control.",
+    "estimated_duration_minutes": 15,
+    "clinical_note": "Starts on the mat (back and side-lying) before finishing in sitting and standing.",
+    "exercises": [
+      {
+        "exercise_id": "lower_back_glute_bridge",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "hip_clamshells",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "hip_side_lying_abduction",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "hip_sit_to_stand",
+        "order": 4,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "hip_standing_hip_extension",
+        "order": 5,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "hip_monster_walks",
+        "order": 6,
+        "prescription_override": null
+      }
+    ]
+  },
+  {
+    "id": "template_tennis_elbow_wrist_relief",
+    "name": "Tennis Elbow & Wrist Relief",
+    "primary_body_region": "elbow_wrist_hand",
+    "primary_body_region_label": "Elbow, Wrist & Hand",
+    "description": "All-seated forearm tendon loading, gentle mobility, and pain-free grip routine for lateral epicondylitis and repetitive wrist strain.",
+    "estimated_duration_minutes": 10,
+    "clinical_note": "Keep eccentric lowering slow (3–4 seconds) and stay below mild 3/10 discomfort.",
+    "exercises": [
+      {
+        "exercise_id": "wrist_extensor_stretch",
+        "order": 1,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "wrist_flexor_stretch",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "forearm_pronation_supination",
+        "order": 3,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "wrist_eccentric_extension",
+        "order": 4,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "hand_grip_squeeze",
+        "order": 5,
+        "prescription_override": null
+      }
+    ]
+  },
+  {
+    "id": "template_senior_mobility_balance",
+    "name": "General Senior Mobility & Balance",
+    "primary_body_region": "hip",
+    "primary_body_region_label": "Hip & Balance",
+    "description": "Chair-and-counter functional routine building leg strength, safe standing mobility, and fall-prevention balance with zero floor work.",
+    "estimated_duration_minutes": 12,
+    "clinical_note": "Perform next to a sturdy kitchen counter or hallway wall for light fingertip support.",
+    "exercises": [
+      {
+        "exercise_id": "hip_sit_to_stand",
+        "order": 1,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 8,
+          "hold_seconds": 0
+        }
+      },
+      {
+        "exercise_id": "hip_standing_marching",
+        "order": 2,
+        "prescription_override": null
+      },
+      {
+        "exercise_id": "knee_standing_calf_raises",
+        "order": 3,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 10,
+          "hold_seconds": 2
+        }
+      },
+      {
+        "exercise_id": "hip_standing_abduction",
+        "order": 4,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 10,
+          "hold_seconds": 2,
+          "side_label": "Each side"
+        }
+      },
+      {
+        "exercise_id": "hip_single_leg_balance",
+        "order": 5,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 3,
+          "hold_seconds": 15,
+          "side_label": "Each side"
+        }
+      },
+      {
+        "exercise_id": "ankle_tandem_walk",
+        "order": 6,
+        "prescription_override": {
+          "sets": 2,
+          "reps": 10,
+          "hold_seconds": 0
+        }
+      }
+    ]
+  }
+]
