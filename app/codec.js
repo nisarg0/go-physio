@@ -1,7 +1,7 @@
 /**
  * Go Physio — Ultra-Clean Compact Plan URL Codec (v2)
  * Produces short, human-readable WhatsApp links with ZERO ugly base64 gibberish:
- *   https://nisarg0.github.io/go-physio/#/prashant-gokte?ex=0r,1r,2r,3r&by=Dr-Sharma
+ *   https://nisarg0.github.io/go-physio/#/prashant-gogate?ex=0r,1r,2r,3r&by=Dr-Sharma
  *
  * Format per exercise token in `ex` (comma-separated):
  *   <idx>[<sideCode>][.<sets>x<reps>][.<hold>h]
