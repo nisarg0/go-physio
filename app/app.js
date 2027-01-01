@@ -11,6 +11,7 @@
   const Engine = window.GoPhysioEngine;
 
   const LS_DOCTOR_NAME = "gophysio_doctor_name_v1";
+  const LS_DOCTOR_PHONE = "gophysio_doctor_phone_v1";
   const LS_RECENT_PLANS = "gophysio_recent_plans_v1";
 
   const POSITION_ORDER = {
@@ -43,7 +44,7 @@
 
   const patientNameInput = document.getElementById("patientNameInput");
   const doctorNameInput = document.getElementById("doctorNameInput");
-  const patientPhoneInput = document.getElementById("patientPhoneInput");
+  const doctorPhoneInput = document.getElementById("doctorPhoneInput");
   const recentPatientsWrap = document.getElementById("recentPatientsWrap");
   const recentPatientsList = document.getElementById("recentPatientsList");
 
@@ -71,6 +72,9 @@
   const patientDoctorLine = document.getElementById("patientDoctorLine");
   const patientNameHeading = document.getElementById("patientNameHeading");
   const patientSummaryMeta = document.getElementById("patientSummaryMeta");
+  const patientDoctorActions = document.getElementById("patientDoctorActions");
+  const callDoctorBtn = document.getElementById("callDoctorBtn");
+  const waDoctorBtn = document.getElementById("waDoctorBtn");
   const patientExerciseCards = document.getElementById("patientExerciseCards");
   const goToBuilderBtn = document.getElementById("goToBuilderBtn");
 
@@ -143,12 +147,15 @@
     try {
       const savedDoc = localStorage.getItem(LS_DOCTOR_NAME);
       if (savedDoc) doctorNameInput.value = savedDoc;
+      const savedPhone = localStorage.getItem(LS_DOCTOR_PHONE);
+      if (savedPhone) doctorPhoneInput.value = savedPhone;
     } catch (_) {}
   }
 
-  function saveDoctorName() {
+  function saveDoctorPrefs() {
     try {
       localStorage.setItem(LS_DOCTOR_NAME, doctorNameInput.value.trim());
+      localStorage.setItem(LS_DOCTOR_PHONE, doctorPhoneInput.value.trim());
     } catch (_) {}
   }
 
@@ -423,6 +430,7 @@
     return {
       patientName: patientNameInput.value.trim() || "Patient",
       doctorName: doctorNameInput.value.trim(),
+      doctorPhone: doctorPhoneInput.value.trim(),
       items: selectedItems.map((i) => ({ ...i }))
     };
   }
@@ -449,7 +457,7 @@
       showToast("Select at least 1 exercise first");
       return null;
     }
-    saveDoctorName();
+    saveDoctorPrefs();
     const built = updateGeneratedLinkPreview();
     saveRecentPlan(built.plan, built.url);
     return built;
@@ -467,6 +475,18 @@
 
     const totalCount = plan.items.length;
     patientSummaryMeta.textContent = `${totalCount} exercise${totalCount === 1 ? "" : "s"} · Tap Play Video on any exercise to watch the form`;
+
+    if (plan.doctorPhone) {
+      const cleanTel = plan.doctorPhone.replace(/[^\d+]/g, "");
+      const waDigits = plan.doctorPhone.replace(/\D/g, "");
+      const label = plan.doctorName ? `Call ${plan.doctorName}` : "Call Doctor";
+      callDoctorBtn.textContent = `📞 ${label}`;
+      callDoctorBtn.href = `tel:${cleanTel}`;
+      waDoctorBtn.href = `https://wa.me/${waDigits}?text=${encodeURIComponent(`Hi${plan.doctorName ? " " + plan.doctorName : ""}, I have a question about my exercises (${plan.patientName}).`)}`;
+      patientDoctorActions.classList.remove("hidden");
+    } else {
+      patientDoctorActions.classList.add("hidden");
+    }
 
     // Auto-group cleanly by starting position so patients aren't getting up & down repeatedly
     const ordered = plan.items
@@ -649,7 +669,11 @@
 
   patientNameInput.addEventListener("input", () => renderSelectedPlan());
   doctorNameInput.addEventListener("input", () => {
-    saveDoctorName();
+    saveDoctorPrefs();
+    updateGeneratedLinkPreview();
+  });
+  doctorPhoneInput.addEventListener("input", () => {
+    saveDoctorPrefs();
     updateGeneratedLinkPreview();
   });
 
@@ -688,10 +712,7 @@
       `No app download or login needed—just tap the link to watch each exercise.\n` +
       `Tip: Star ⭐ this message so it's easy to find tomorrow!`;
 
-    const phoneDigits = patientPhoneInput.value.replace(/\D/g, "");
-    const waUrl = phoneDigits
-      ? `https://wa.me/${phoneDigits}?text=${encodeURIComponent(msg)}`
-      : `https://wa.me/?text=${encodeURIComponent(msg)}`;
+    const waUrl = `https://wa.me/?text=${encodeURIComponent(msg)}`;
     window.open(waUrl, "_blank");
   });
 
